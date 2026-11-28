@@ -89,6 +89,12 @@ jobs:
         if: ${{ !inputs.tools-only }}
         run: npm ci
 
+      - name: Setup Git
+        if: ${{ !inputs.tools-only }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
       - name: Load Surfer CI setup
         if: ${{ !inputs.tools-only }}
         run: npm run surfer -- ci --brand release --display-version "${{ inputs.display-version }}"
@@ -109,6 +115,9 @@ jobs:
           SURFER_PLATFORM: linux
         run: |
           cd engine
+          if ! git rev-parse --verify HEAD >/dev/null 2>&1; then
+            git commit --allow-empty -m "zen base" --no-verify
+          fi
           ./mach --no-interactive bootstrap --application-choice browser
 
       - name: Build Zen Browser (Linux x86_64, non-PGO/non-LTO for free runner)

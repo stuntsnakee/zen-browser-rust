@@ -64,65 +64,67 @@ function createFix(lines, message) {
   return { text: fix.text, range: [start, end] };
 }
 
+function preprocess(text, filename) {
+  if (!isSelfHostedFile(filename)) {
+    return [text];
+  }
+
+  let lines = text.split(/\n/);
+  for (let i = 0; i < lines.length; i++) {
+    if (!macroRegex.test(lines[i])) {
+      // No macro here, nothing to do.
+      continue;
+    }
+
+    for (; i < lines.length; i++) {
+      // The macro isn't correctly indented, so we need to instruct
+      // prettier to ignore them.
+      lines[i] = "// prettier-ignore -- " + lines[i];
+
+      // If the line ends with a backslash (\), the next line
+      // is also part of part of the macro.
+      if (!lines[i].endsWith("\\")) {
+        break;
+      }
+    }
+  }
+
+  return [lines.join("\n")];
+}
+
+function postprocess(messages, filename) {
+  // Don't attempt to create fixes for any non-selfhosted files.
+  if (!isSelfHostedFile(filename)) {
+    return [].concat(...messages);
+  }
+
+  let lines = null;
+
+  let result = [];
+  for (let message of messages.flat()) {
+    if (message.fix) {
+      if (lines === null) {
+        lines = tryReadFile(filename).split(/\n/);
+      }
+
+      let fix = createFix(lines, message);
+      if (fix) {
+        message.fix = fix;
+      } else {
+        // We couldn't create a fix, so we better remove the passed in fix,
+        // because its range points to the preprocessor output, but the post-
+        // processor must translate it into a range of the original source.
+        delete message.fix;
+      }
+    }
+
+    result.push(message);
+  }
+  return result;
+}
+
 module.exports = {
-  preprocess(text, filename) {
-    if (!isSelfHostedFile(filename)) {
-      return [text];
-    }
-
-    let lines = text.split(/\n/);
-    for (let i = 0; i < lines.length; i++) {
-      if (!macroRegex.test(lines[i])) {
-        // No macro here, nothing to do.
-        continue;
-      }
-
-      for (; i < lines.length; i++) {
-        // The macro isn't correctly indented, so we need to instruct
-        // prettier to ignore them.
-        lines[i] = "// prettier-ignore -- " + lines[i];
-
-        // If the line ends with a backslash (\), the next line
-        // is also part of part of the macro.
-        if (!lines[i].endsWith("\\")) {
-          break;
-        }
-      }
-    }
-
-    return [lines.join("\n")];
-  },
-
-  postprocess(messages, filename) {
-    // Don't attempt to create fixes for any non-selfhosted files.
-    if (!isSelfHostedFile(filename)) {
-      return [].concat(...messages);
-    }
-
-    let lines = null;
-
-    let result = [];
-    for (let message of messages.flat()) {
-      if (message.fix) {
-        if (lines === null) {
-          lines = tryReadFile(filename).split(/\n/);
-        }
-
-        let fix = createFix(lines, message);
-        if (fix) {
-          message.fix = fix;
-        } else {
-          // We couldn't create a fix, so we better remove the passed in fix,
-          // because its range points to the preprocessor output, but the post-
-          // processor must translate it into a range of the original source.
-          delete message.fix;
-        }
-      }
-
-      result.push(message);
-    }
-    return result;
-  },
-
+  preprocess,
+  postprocess,
   supportsAutofix: true,
 };

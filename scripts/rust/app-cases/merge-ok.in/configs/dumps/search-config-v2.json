@@ -1,0 +1,7 @@
+// comment
+{
+  "remove": {
+    "identifiers": ["perplexity", "wikipedia-*"]
+  },
+  "timestamp": 200
+}

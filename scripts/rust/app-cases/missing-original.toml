@@ -1,0 +1,5 @@
+bin.name = "update_service_dumps"
+args = []
+status.code = 1
+fs.sandbox = true
+fs.base = "missing-original.in"

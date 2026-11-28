@@ -1,0 +1,5 @@
+bin.name = "build_tokens"
+args = ["--from-studio", "studio.json"]
+status.code = 0
+fs.sandbox = true
+fs.base = "from-studio-empty.in"

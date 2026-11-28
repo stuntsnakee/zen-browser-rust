@@ -1,0 +1,17 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "update_service_dumps",
+  "commands": [],
+  "units": [
+    {
+      "name": "update-service-dumps",
+      "crate": "update-service-dumps-rs",
+      "path": "../update-service-dumps-rs",
+      "commands": [
+        "update_service_dumps"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_UPDATE_SERVICE_DUMPS"
+    }
+  ],
+  "lifted": true
+}

@@ -1,0 +1,4 @@
+bin.name = "build_tokens"
+args = []
+status.code = 0
+fs.sandbox = true

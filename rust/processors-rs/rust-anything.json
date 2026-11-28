@@ -1,0 +1,61 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/oguz/Belgeler/zen-browser-rust",
+  "unit": "tools/eslint-plugin-spidermonkey-js/lib/processors/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "processors-rs",
+  "exports": [
+    {
+      "name": "preprocess",
+      "file": "tools/eslint-plugin-spidermonkey-js/lib/processors/self-hosted.js",
+      "line": 67,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "filename",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "postprocess",
+      "file": "tools/eslint-plugin-spidermonkey-js/lib/processors/self-hosted.js",
+      "line": 95,
+      "params": [
+        {
+          "name": "messages",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "filename",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "bindings"
+}

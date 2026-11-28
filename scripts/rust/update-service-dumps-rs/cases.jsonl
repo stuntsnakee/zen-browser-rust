@@ -1,0 +1,92 @@
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, {"a": "b"}], "ok": {"data": [], "a": "b", "timestamp": null}}
+{"fn": "merge_dumps", "args": ["x", ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, {"a": "b"}], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, {}], "ok": {"data": [], "timestamp": null}}
+{"fn": "merge_dumps", "args": [{}, {"a": {"b": "c"}}], "ok": {"data": [], "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"a": "b"}, {"a": {"b": "c"}}], "ok": {"data": [], "a": "b", "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], {"a": {"b": "c"}}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", {"a": {"b": "c"}}], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, {"a": {"b": "c"}}], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", {"a": "b"}], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, {"a": "b"}], "ok": {"data": [], "timestamp": null}}
+{"fn": "merge_dumps", "args": [["a", 1], ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], {"a": "b"}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, {}], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], {"a": {"b": "c"}}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], {"a": "b"}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], {}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, {"a": {"b": "c"}}], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, {}], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [["a", 1], []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [null, {"a": "b"}], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, {}], "ok": {"data": [], "a": "b", "timestamp": null}}
+{"fn": "merge_dumps", "args": [{}, ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], {}], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [true, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, {}], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, []], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, {"a": "b"}], "ok": {"data": [], "a": {"b": "c"}, "timestamp": null}}
+{"fn": "merge_dumps", "args": [true, {"a": "b"}], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, {"a": {"b": "c"}}], "ok": {"data": [], "a": {"b": "c"}, "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, {}], "ok": {"data": [], "a": {"b": "c"}, "timestamp": null}}
+{"fn": "merge_dumps", "args": ["x", "X"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{}, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, {"a": {"b": "c"}}], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[], ["a", 1]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": ["x", {}], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [0, 0], "error": "AttributeError: 'int' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, true], "error": "AttributeError: 'bool' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": "b"}, "x"], "error": "AttributeError: 'str' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"zebra": 1, "apple": 2, "10": 3, "2": 4, "é": 5, "Apple": 6}, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"n": 9007199254740993, "f": 1e+21, "t": 0.1, "neg": -7}, null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [[3, 1, 2], null], "error": "AttributeError: 'NoneType' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, {"zebra": 1, "apple": 2, "10": 3, "2": 4, "é": 5, "Apple": 6}], "ok": {"data": [], "a": {"b": "c"}, "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, {"n": 9007199254740993, "f": 1e+21, "t": 0.1, "neg": -7}], "ok": {"data": [], "a": {"b": "c"}, "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"a": {"b": "c"}}, [3, 1, 2]], "error": "AttributeError: 'list' object has no attribute 'get'"}
+{"fn": "merge_dumps", "args": [{"data": [{"identifier": "google"}, {"identifier": "perplexity"}, {"identifier": "wikipedia"}, {"identifier": "wikipedia-en"}, {"identifier": "ebay-us"}, {"identifier": "ddg"}], "timestamp": 100, "extra": "keep"}, {"remove": {"identifiers": ["perplexity", "wikipedia", "wikipedia-*", "ebay", "ebay-*"]}}], "ok": {"data": [{"identifier": "google"}, {"identifier": "ddg"}], "timestamp": 100, "extra": "keep"}}
+{"fn": "merge_dumps", "args": [{"data": [{"identifier": "google"}, {"identifier": "bing"}], "timestamp": 100}, {"remove": {"identifiers": []}, "timestamp": 200}], "ok": {"data": [{"identifier": "google"}, {"identifier": "bing"}], "timestamp": 200}}
+{"fn": "merge_dumps", "args": [{"other": 1}, {"remove": {"identifiers": ["x"]}}], "ok": {"data": [], "other": 1, "timestamp": null}}
+{"fn": "merge_dumps", "args": [{"data": [{"identifier": "a"}, {"identifier": "b*"}]}, {"remove": {"identifiers": ["b*"]}}], "ok": {"data": [{"identifier": "a"}], "timestamp": null}}

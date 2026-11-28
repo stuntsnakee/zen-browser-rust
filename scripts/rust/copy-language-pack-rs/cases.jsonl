@@ -1,0 +1,447 @@
+{"fn": "get_language_code", "args": ["a😀b😀c"], "ok": "a😀b😀c"}
+{"fn": "get_language_code", "args": ["ns:key.path"], "ok": "ns:key.path"}
+{"fn": "get_language_code", "args": ["./x/**/*.json"], "ok": "./x/**/*.json"}
+{"fn": "get_language_code", "args": ["a.b.c"], "ok": "a.b.c"}
+{"fn": "get_language_code", "args": ["{name} has {count} items"], "ok": "{name} has {count} items"}
+{"fn": "get_language_code", "args": ["tab\tseparated"], "ok": "tab\tseparated"}
+{"fn": "get_language_code", "args": ["hello"], "ok": "hello"}
+{"fn": "get_language_code", "args": ["straße"], "ok": "straße"}
+{"fn": "get_language_code", "args": ["emoji 👍🏽 mix"], "ok": "emoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["a😀b😀cHELLO"], "ok": "a😀b😀cHELLO"}
+{"fn": "get_language_code", "args": ["﻿bom"], "ok": "﻿bom"}
+{"fn": "get_language_code", "args": ["日本語のテキスト"], "ok": "日本語のテキスト"}
+{"fn": "get_language_code", "args": ["ΣΊΣΥΦΟΣ"], "ok": "ΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["abcemoji 👍🏽 mix"], "ok": "abcemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["./x/**/*.json日本語のテキスト"], "ok": "./x/**/*.json日本語のテキスト"}
+{"fn": "get_language_code", "args": ["abc"], "ok": "abc"}
+{"fn": "get_language_code", "args": ["ünïcödé"], "ok": "ünïcödé"}
+{"fn": "get_language_code", "args": ["﻿bom./x/**/*.json"], "ok": "﻿bom./x/**/*.json"}
+{"fn": "get_language_code", "args": ["ab"], "ok": "ab"}
+{"fn": "get_language_code", "args": ["hello world./x/**/*.json"], "ok": "hello world./x/**/*.json"}
+{"fn": "get_language_code", "args": [":"], "ok": ":"}
+{"fn": "get_language_code", "args": ["line1\nline2"], "ok": "line1\nline2"}
+{"fn": "get_language_code", "args": ["a:b:c"], "ok": "a:b:c"}
+{"fn": "get_language_code", "args": [""], "ok": ""}
+{"fn": "get_language_code", "args": ["emoji 👍🏽 mixİstanbul"], "ok": "emoji 👍🏽 mixİstanbul"}
+{"fn": "get_language_code", "args": ["./x/**/*.jsonabc"], "ok": "./x/**/*.jsonabc"}
+{"fn": "get_language_code", "args": ["é"], "ok": "é"}
+{"fn": "get_language_code", "args": ["a"], "ok": "a"}
+{"fn": "get_language_code", "args": ["{name} has {count} itemsa:b:c"], "ok": "{name} has {count} itemsa:b:c"}
+{"fn": "get_language_code", "args": ["src/a/b.ts"], "ok": "src/a/b.ts"}
+{"fn": "get_language_code", "args": ["hello world"], "ok": "hello world"}
+{"fn": "get_language_code", "args": ["./x/**/*.json😀"], "ok": "./x/**/*.json😀"}
+{"fn": "get_language_code", "args": ["😀"], "ok": "😀"}
+{"fn": "get_language_code", "args": ["İstanbulabc"], "ok": "İstanbulabc"}
+{"fn": "get_language_code", "args": ["a:b:cHELLO"], "ok": "a:b:cHELLO"}
+{"fn": "get_language_code", "args": ["HELLO"], "ok": "HELLO"}
+{"fn": "get_language_code", "args": ["tab\tseparatedtrailing."], "ok": "tab\tseparatedtrailing."}
+{"fn": "get_language_code", "args": ["a..ba:b:c"], "ok": "a..ba:b:c"}
+{"fn": "get_language_code", "args": ["a..b"], "ok": "a..b"}
+{"fn": "get_language_code", "args": ["hello world.leading"], "ok": "hello world.leading"}
+{"fn": "get_language_code", "args": ["ünïcödéemoji 👍🏽 mix"], "ok": "ünïcödéemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["İstanbulHELLO"], "ok": "İstanbulHELLO"}
+{"fn": "get_language_code", "args": ["straßehello world"], "ok": "straßehello world"}
+{"fn": "get_language_code", "args": ["ns:key.patha:b:c"], "ok": "ns:key.patha:b:c"}
+{"fn": "get_language_code", "args": ["İstanbul:"], "ok": "İstanbul:"}
+{"fn": "get_language_code", "args": ["日本語のテキストa.b.c"], "ok": "日本語のテキストa.b.c"}
+{"fn": "get_language_code", "args": ["İstanbulΣΊΣΥΦΟΣ"], "ok": "İstanbulΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["{name} has {count} itemsΣΊΣΥΦΟΣ"], "ok": "{name} has {count} itemsΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["İstanbul"], "ok": "İstanbul"}
+{"fn": "get_language_code", "args": ["key_name-1"], "ok": "key_name-1"}
+{"fn": "get_language_code", "args": ["a:"], "ok": "a:"}
+{"fn": "get_language_code", "args": ["hello worldHello World"], "ok": "hello worldHello World"}
+{"fn": "get_language_code", "args": ["aabc"], "ok": "aabc"}
+{"fn": "get_language_code", "args": ["  padded  "], "ok": "  padded  "}
+{"fn": "get_language_code", "args": ["ΣΊΣΥΦΟΣ😀"], "ok": "ΣΊΣΥΦΟΣ😀"}
+{"fn": "get_language_code", "args": ["😀abc"], "ok": "😀abc"}
+{"fn": "get_language_code", "args": ["a:b:cHello World"], "ok": "a:b:cHello World"}
+{"fn": "get_language_code", "args": ["ΣΊΣΥΦΟΣns:key.path"], "ok": "ΣΊΣΥΦΟΣns:key.path"}
+{"fn": "get_language_code", "args": ["trailing."], "ok": "trailing."}
+{"fn": "get_language_code", "args": ["straße.leading"], "ok": "straße.leading"}
+{"fn": "get_language_code", "args": ["helloabc"], "ok": "helloabc"}
+{"fn": "get_language_code", "args": ["éemoji 👍🏽 mix"], "ok": "éemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["trailing.ns:key.path"], "ok": "trailing.ns:key.path"}
+{"fn": "get_language_code", "args": ["a..bHello World"], "ok": "a..bHello World"}
+{"fn": "get_language_code", "args": ["ünïcödéünïcödé"], "ok": "ünïcödéünïcödé"}
+{"fn": "get_language_code", "args": ["helloemoji 👍🏽 mix"], "ok": "helloemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["ns:key.pathΣΊΣΥΦΟΣ"], "ok": "ns:key.pathΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["a😀b😀c.leading"], "ok": "a😀b😀c.leading"}
+{"fn": "get_language_code", "args": ["  padded  ab"], "ok": "  padded  ab"}
+{"fn": "get_language_code", "args": ["  padded  hello world"], "ok": "  padded  hello world"}
+{"fn": "get_language_code", "args": ["Hello World"], "ok": "Hello World"}
+{"fn": "get_language_code", "args": ["HELLOabc"], "ok": "HELLOabc"}
+{"fn": "get_language_code", "args": [".leading"], "ok": ".leading"}
+{"fn": "get_language_code", "args": ["HELLOemoji 👍🏽 mix"], "ok": "HELLOemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": [":ns:key.path"], "ok": ":ns:key.path"}
+{"fn": "get_language_code", "args": ["./x/**/*.json./x/**/*.json"], "ok": "./x/**/*.json./x/**/*.json"}
+{"fn": "get_language_code", "args": ["a:b:cé"], "ok": "a:b:cé"}
+{"fn": "get_language_code", "args": ["ünïcödétrailing."], "ok": "ünïcödétrailing."}
+{"fn": "get_language_code", "args": ["a😀b😀chello world"], "ok": "a😀b😀chello world"}
+{"fn": "get_language_code", "args": ["trailing.HELLO"], "ok": "trailing.HELLO"}
+{"fn": "get_language_code", "args": ["abé"], "ok": "abé"}
+{"fn": "get_language_code", "args": ["Hello Worlda:b:c"], "ok": "Hello Worlda:b:c"}
+{"fn": "get_language_code", "args": ["éHELLO"], "ok": "éHELLO"}
+{"fn": "get_language_code", "args": ["hello worlda..b"], "ok": "hello worlda..b"}
+{"fn": "get_language_code", "args": ["ünïcödéa"], "ok": "ünïcödéa"}
+{"fn": "get_language_code", "args": [":é"], "ok": ":é"}
+{"fn": "get_language_code", "args": ["ünïcödékey_name-1"], "ok": "ünïcödékey_name-1"}
+{"fn": "get_language_code", "args": ["key_name-1😀"], "ok": "key_name-1😀"}
+{"fn": "get_language_code", "args": ["abHello World"], "ok": "abHello World"}
+{"fn": "get_language_code", "args": ["a:b:c﻿bom"], "ok": "a:b:c﻿bom"}
+{"fn": "get_language_code", "args": ["tab\tseparatedemoji 👍🏽 mix"], "ok": "tab\tseparatedemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["line1\nline2😀"], "ok": "line1\nline2😀"}
+{"fn": "get_language_code", "args": ["  padded  src/a/b.ts"], "ok": "  padded  src/a/b.ts"}
+{"fn": "get_language_code", "args": ["hello日本語のテキスト"], "ok": "hello日本語のテキスト"}
+{"fn": "get_language_code", "args": ["﻿bomünïcödé"], "ok": "﻿bomünïcödé"}
+{"fn": "get_language_code", "args": ["key_name-1abc"], "ok": "key_name-1abc"}
+{"fn": "get_language_code", "args": [".leading./x/**/*.json"], "ok": ".leading./x/**/*.json"}
+{"fn": "get_language_code", "args": ["src/a/b.tsab"], "ok": "src/a/b.tsab"}
+{"fn": "get_language_code", "args": ["日本語のテキストHello World"], "ok": "日本語のテキストHello World"}
+{"fn": "get_language_code", "args": [".leading  padded  "], "ok": ".leading  padded  "}
+{"fn": "get_language_code", "args": ["straßehello"], "ok": "straßehello"}
+{"fn": "get_language_code", "args": ["straße  padded  "], "ok": "straße  padded  "}
+{"fn": "get_language_code", "args": ["日本語のテキスト.leading"], "ok": "日本語のテキスト.leading"}
+{"fn": "get_language_code", "args": ["﻿bomhello world"], "ok": "﻿bomhello world"}
+{"fn": "get_language_code", "args": ["line1\nline2Hello World"], "ok": "line1\nline2Hello World"}
+{"fn": "get_language_code", "args": ["straßeemoji 👍🏽 mix"], "ok": "straßeemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["key_name-1日本語のテキスト"], "ok": "key_name-1日本語のテキスト"}
+{"fn": "get_language_code", "args": ["key_name-1key_name-1"], "ok": "key_name-1key_name-1"}
+{"fn": "get_language_code", "args": ["  padded  key_name-1"], "ok": "  padded  key_name-1"}
+{"fn": "get_language_code", "args": ["{name} has {count} items😀"], "ok": "{name} has {count} items😀"}
+{"fn": "get_language_code", "args": ["Hello Worldstraße"], "ok": "Hello Worldstraße"}
+{"fn": "get_language_code", "args": ["aba😀b😀c"], "ok": "aba😀b😀c"}
+{"fn": "get_language_code", "args": [":a:b:c"], "ok": ":a:b:c"}
+{"fn": "get_language_code", "args": ["a:b:c./x/**/*.json"], "ok": "a:b:c./x/**/*.json"}
+{"fn": "get_language_code", "args": ["😀ns:key.path"], "ok": "😀ns:key.path"}
+{"fn": "get_language_code", "args": [":Hello World"], "ok": ":Hello World"}
+{"fn": "get_language_code", "args": ["a:b:ctrailing."], "ok": "a:b:ctrailing."}
+{"fn": "get_language_code", "args": ["日本語のテキストline1\nline2"], "ok": "日本語のテキストline1\nline2"}
+{"fn": "get_language_code", "args": ["straßeΣΊΣΥΦΟΣ"], "ok": "straßeΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["Hello World😀"], "ok": "Hello World😀"}
+{"fn": "get_language_code", "args": ["HELLOa.b.c"], "ok": "HELLOa.b.c"}
+{"fn": "get_language_code", "args": ["{name} has {count} itemsa😀b😀c"], "ok": "{name} has {count} itemsa😀b😀c"}
+{"fn": "get_language_code", "args": ["  padded  a..b"], "ok": "  padded  a..b"}
+{"fn": "get_language_code", "args": ["ékey_name-1"], "ok": "ékey_name-1"}
+{"fn": "get_language_code", "args": ["aba..b"], "ok": "aba..b"}
+{"fn": "get_language_code", "args": ["helloİstanbul"], "ok": "helloİstanbul"}
+{"fn": "get_language_code", "args": ["  padded  ns:key.path"], "ok": "  padded  ns:key.path"}
+{"fn": "get_language_code", "args": ["éa😀b😀c"], "ok": "éa😀b😀c"}
+{"fn": "get_language_code", "args": ["a😀b😀cabc"], "ok": "a😀b😀cabc"}
+{"fn": "get_language_code", "args": ["a.b.c😀"], "ok": "a.b.c😀"}
+{"fn": "get_language_code", "args": ["./x/**/*.jsonemoji 👍🏽 mix"], "ok": "./x/**/*.jsonemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["line1\nline2emoji 👍🏽 mix"], "ok": "line1\nline2emoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["😀emoji 👍🏽 mix"], "ok": "😀emoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["ünïcödé😀"], "ok": "ünïcödé😀"}
+{"fn": "get_language_code", "args": ["trailing.abc"], "ok": "trailing.abc"}
+{"fn": "get_language_code", "args": ["Hello Worlda"], "ok": "Hello Worlda"}
+{"fn": "get_language_code", "args": ["aba:b:c"], "ok": "aba:b:c"}
+{"fn": "get_language_code", "args": ["astraße"], "ok": "astraße"}
+{"fn": "get_language_code", "args": ["src/a/b.tsHELLO"], "ok": "src/a/b.tsHELLO"}
+{"fn": "get_language_code", "args": ["éns:key.path"], "ok": "éns:key.path"}
+{"fn": "get_language_code", "args": ["İstanbulhello"], "ok": "İstanbulhello"}
+{"fn": "get_language_code", "args": ["ünïcödétab\tseparated"], "ok": "ünïcödétab\tseparated"}
+{"fn": "get_language_code", "args": ["İstanbul{name} has {count} items"], "ok": "İstanbul{name} has {count} items"}
+{"fn": "get_language_code", "args": [":hello world"], "ok": ":hello world"}
+{"fn": "get_language_code", "args": ["éab"], "ok": "éab"}
+{"fn": "get_language_code", "args": ["a:b:c  padded  "], "ok": "a:b:c  padded  "}
+{"fn": "get_language_code", "args": ["a..b﻿bom"], "ok": "a..b﻿bom"}
+{"fn": "get_language_code", "args": ["a.b.ckey_name-1"], "ok": "a.b.ckey_name-1"}
+{"fn": "get_language_code", "args": ["abemoji 👍🏽 mix"], "ok": "abemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["hello world:"], "ok": "hello world:"}
+{"fn": "get_language_code", "args": ["straßeé"], "ok": "straßeé"}
+{"fn": "get_language_code", "args": ["./x/**/*.jsonhello"], "ok": "./x/**/*.jsonhello"}
+{"fn": "get_language_code", "args": ["Hello Worldemoji 👍🏽 mix"], "ok": "Hello Worldemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["😀﻿bom"], "ok": "😀﻿bom"}
+{"fn": "get_language_code", "args": ["hello worldemoji 👍🏽 mix"], "ok": "hello worldemoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["helloa"], "ok": "helloa"}
+{"fn": "get_language_code", "args": ["tab\tseparateda..b"], "ok": "tab\tseparateda..b"}
+{"fn": "get_language_code", "args": ["a.b.cΣΊΣΥΦΟΣ"], "ok": "a.b.cΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["trailing.a"], "ok": "trailing.a"}
+{"fn": "get_language_code", "args": ["tab\tseparated.leading"], "ok": "tab\tseparated.leading"}
+{"fn": "get_language_code", "args": ["a:b:cline1\nline2"], "ok": "a:b:cline1\nline2"}
+{"fn": "get_language_code", "args": ["hello worldstraße"], "ok": "hello worldstraße"}
+{"fn": "get_language_code", "args": ["{name} has {count} itemsHello World"], "ok": "{name} has {count} itemsHello World"}
+{"fn": "get_language_code", "args": ["aHELLO"], "ok": "aHELLO"}
+{"fn": "get_language_code", "args": ["ab{name} has {count} items"], "ok": "ab{name} has {count} items"}
+{"fn": "get_language_code", "args": ["﻿bomHELLO"], "ok": "﻿bomHELLO"}
+{"fn": "get_language_code", "args": ["atab\tseparated"], "ok": "atab\tseparated"}
+{"fn": "get_language_code", "args": ["src/a/b.tsa😀b😀c"], "ok": "src/a/b.tsa😀b😀c"}
+{"fn": "get_language_code", "args": ["./x/**/*.jsonhello world"], "ok": "./x/**/*.jsonhello world"}
+{"fn": "get_language_code", "args": ["emoji 👍🏽 mix日本語のテキスト"], "ok": "emoji 👍🏽 mix日本語のテキスト"}
+{"fn": "get_language_code", "args": ["hellosrc/a/b.ts"], "ok": "hellosrc/a/b.ts"}
+{"fn": "get_language_code", "args": ["./x/**/*.json.leading"], "ok": "./x/**/*.json.leading"}
+{"fn": "get_language_code", "args": ["a😀b😀c日本語のテキスト"], "ok": "a😀b😀c日本語のテキスト"}
+{"fn": "get_language_code", "args": ["trailing.ΣΊΣΥΦΟΣ"], "ok": "trailing.ΣΊΣΥΦΟΣ"}
+{"fn": "get_language_code", "args": ["İstanbulns:key.path"], "ok": "İstanbulns:key.path"}
+{"fn": "get_language_code", "args": ["abab"], "ok": "abab"}
+{"fn": "get_language_code", "args": ["hello worldé"], "ok": "hello worldé"}
+{"fn": "get_language_code", "args": ["Hello Worldtab\tseparated"], "ok": "Hello Worldtab\tseparated"}
+{"fn": "get_language_code", "args": ["trailing.日本語のテキスト"], "ok": "trailing.日本語のテキスト"}
+{"fn": "get_language_code", "args": ["emoji 👍🏽 mixabc"], "ok": "emoji 👍🏽 mixabc"}
+{"fn": "get_language_code", "args": ["﻿bom😀"], "ok": "﻿bom😀"}
+{"fn": "get_language_code", "args": ["trailing.emoji 👍🏽 mix"], "ok": "trailing.emoji 👍🏽 mix"}
+{"fn": "get_language_code", "args": ["日本語のテキスト﻿bom"], "ok": "日本語のテキスト﻿bom"}
+{"fn": "get_language_code", "args": ["{name} has {count} itemshello"], "ok": "{name} has {count} itemshello"}
+{"fn": "get_language_code", "args": ["./x/**/*.jsonstraße"], "ok": "./x/**/*.jsonstraße"}
+{"fn": "get_language_code", "args": ["İstanbultrailing."], "ok": "İstanbultrailing."}
+{"fn": "get_language_code", "args": ["éstraße"], "ok": "éstraße"}
+{"fn": "get_language_code", "args": ["akey_name-1"], "ok": "akey_name-1"}
+{"fn": "get_language_code", "args": [".leadingİstanbul"], "ok": ".leadingİstanbul"}
+{"fn": "get_language_code", "args": ["straßeabc"], "ok": "straßeabc"}
+{"fn": "get_language_code", "args": ["./x/**/*.json:"], "ok": "./x/**/*.json:"}
+{"fn": "get_language_code", "args": ["a😀b😀c😀"], "ok": "a😀b😀c😀"}
+{"fn": "get_language_code", "args": ["emoji 👍🏽 mix😀"], "ok": "emoji 👍🏽 mix😀"}
+{"fn": "get_language_code", "args": ["😀hello world"], "ok": "😀hello world"}
+{"fn": "get_language_code", "args": ["line1\nline2.leading"], "ok": "line1\nline2.leading"}
+{"fn": "get_language_code", "args": ["src/a/b.tstrailing."], "ok": "src/a/b.tstrailing."}
+{"fn": "get_language_code", "args": ["line1\nline2a"], "ok": "line1\nline2a"}
+{"fn": "get_language_code", "args": ["src/a/b.tsns:key.path"], "ok": "src/a/b.tsns:key.path"}
+{"fn": "get_language_code", "args": ["ünïcödéé"], "ok": "ünïcödéé"}
+{"fn": "get_language_code", "args": ["éline1\nline2"], "ok": "éline1\nline2"}
+{"fn": "get_language_code", "args": ["héllo wörld"], "ok": "héllo wörld"}
+{"fn": "get_language_code", "args": ["👍🏽 thumbs"], "ok": "👍🏽 thumbs"}
+{"fn": "get_language_code", "args": ["日本語"], "ok": "日本語"}
+{"fn": "get_language_code", "args": ["ılık ırmak"], "ok": "ılık ırmak"}
+{"fn": "get_language_code", "args": ["👨‍👩‍👧 family"], "ok": "👨‍👩‍👧 family"}
+{"fn": "get_language_code", "args": ["a b"], "ok": "a b"}
+{"fn": "get_language_code", "args": ["a😀b"], "ok": "a😀b"}
+{"fn": "get_language_code", "args": ["a²b x½ y①"], "ok": "a²b x½ y①"}
+{"fn": "get_language_code", "args": ["aⅠb Ⅻ"], "ok": "aⅠb Ⅻ"}
+{"fn": "get_language_code", "args": ["a𐐀b 𝐀bc"], "ok": "a𐐀b 𝐀bc"}
+{"fn": "get_language_code", "args": ["कि ٣٤"], "ok": "कि ٣٤"}
+{"fn": "copy_files", "args": [":", "😀"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": ["abab", "line1\nline2ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path 'abab' does not exist."}
+{"fn": "copy_files", "args": ["S:KEY", "ns:key.path"], "error": "FileNotFoundError: Source path 'S:KEY' does not exist."}
+{"fn": "copy_files", "args": ["1ab", "key_name-1ab"], "error": "FileNotFoundError: Source path '1ab' does not exist."}
+{"fn": "copy_files", "args": ["a😀b😀c", "src/a/b.ts"], "error": "FileNotFoundError: Source path 'a😀b😀c' does not exist."}
+{"fn": "copy_files", "args": ["a", ":"], "error": "FileNotFoundError: Source path 'a' does not exist."}
+{"fn": "copy_files", "args": ["İstanbul", "hello"], "error": "FileNotFoundError: Source path 'İstanbul' does not exist."}
+{"fn": "copy_files", "args": ["é", "  padded  tab\tseparated"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "key_name-1"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "B."], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["abctab\tseparated", "Hello World"], "error": "FileNotFoundError: Source path 'abctab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "ns:key.path"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["straßeemoji 👍🏽 mix", "ns:key.pathkey_name-1"], "error": "FileNotFoundError: Source path 'straßeemoji 👍🏽 mix' does not exist."}
+{"fn": "copy_files", "args": [" {co", "{name} has {count} items"], "error": "FileNotFoundError: Source path ' {co' does not exist."}
+{"fn": "copy_files", "args": ["", "hello worlda😀b😀c"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c", "ab"], "error": "FileNotFoundError: Source path 'a.b.c' does not exist."}
+{"fn": "copy_files", "args": ["😀", "key_name-1"], "error": "FileNotFoundError: Source path '😀' does not exist."}
+{"fn": "copy_files", "args": ["trailing.", "a😀b😀c"], "error": "FileNotFoundError: Source path 'trailing.' does not exist."}
+{"fn": "copy_files", "args": ["emoji 👍🏽 mix", ".leadingsrc/a/b.ts"], "error": "FileNotFoundError: Source path 'emoji 👍🏽 mix' does not exist."}
+{"fn": "copy_files", "args": ["h", "ns:key.path"], "error": "FileNotFoundError: Source path 'h' does not exist."}
+{"fn": "copy_files", "args": ["straße", "emoji 👍🏽 mix./x/**/*.json"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["hello", "ünïcödé"], "error": "FileNotFoundError: Source path 'hello' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "./x/**/*.json"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["a:b:c", "c"], "error": "FileNotFoundError: Source path 'a:b:c' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "key_name-1"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "key_name-1日本語のテキスト"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["{name} has {count} items", "日本語のテキストline1\nline2"], "error": "FileNotFoundError: Source path '{name} has {count} items' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "separ"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", ":"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["hello world", ":"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["hello", "tab\tseparated"], "error": "FileNotFoundError: Source path 'hello' does not exist."}
+{"fn": "copy_files", "args": ["straße", "key_name-1hello"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["key_name-1﻿bom", "ünïcödé"], "error": "FileNotFoundError: Source path 'key_name-1﻿bom' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", "tab\tseparated"], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["a", "trailing."], "error": "FileNotFoundError: Source path 'a' does not exist."}
+{"fn": "copy_files", "args": ["./x/**/*.jsona.b.c", "İstanbul"], "error": "FileNotFoundError: Source path './x/**/*.jsona.b.c' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "trailing."], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", ""], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["./x/**/*.json", "日本語のテキスト"], "error": "FileNotFoundError: Source path './x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "trailing.emoji 👍🏽 mix"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["raili", "trailing."], "error": "FileNotFoundError: Source path 'raili' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "﻿bom"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["a..b", "ab"], "error": "FileNotFoundError: Source path 'a..b' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "İstanbul"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["b", "abc"], "error": "FileNotFoundError: Source path 'b' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", ""], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["h", "hello"], "error": "FileNotFoundError: Source path 'h' does not exist."}
+{"fn": "copy_files", "args": ["a😀b😀c", "😀"], "error": "FileNotFoundError: Source path 'a😀b😀c' does not exist."}
+{"fn": "copy_files", "args": ["é", "  padded  "], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["c", "aba😀b😀c"], "error": "FileNotFoundError: Source path 'c' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "日本語のテキスト"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["abab", "HELLO"], "error": "FileNotFoundError: Source path 'abab' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "a..bstraße"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["é", "́"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["hello./x/**/*.json", "a.b.c"], "error": "FileNotFoundError: Source path 'hello./x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "src/a/b.ts"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "tab\tseparated"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["{name} has {count} items", "key_name-1"], "error": "FileNotFoundError: Source path '{name} has {count} items' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣa:b:c", "hello world"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣa:b:c' does not exist."}
+{"fn": "copy_files", "args": ["😀./x/**/*.json", "./x/"], "error": "FileNotFoundError: Source path '😀./x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["IN", ".leading"], "error": "FileNotFoundError: Source path 'IN' does not exist."}
+{"fn": "copy_files", "args": ["ns:key.path", ".leadingünïcödé"], "error": "FileNotFoundError: Source path 'ns:key.path' does not exist."}
+{"fn": "copy_files", "args": ["Hello Worlda😀b😀c", "abcHELLO"], "error": "FileNotFoundError: Source path 'Hello Worlda😀b😀c' does not exist."}
+{"fn": "copy_files", "args": ["", "İstanbulİstanbul"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.tshello", "trailing."], "error": "FileNotFoundError: Source path 'src/a/b.tshello' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c", ".leading"], "error": "FileNotFoundError: Source path 'a.b.c' does not exist."}
+{"fn": "copy_files", "args": ["emoji 👍🏽 mix", "i 👍🏽 "], "error": "FileNotFoundError: Source path 'emoji 👍🏽 mix' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣ", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣ' does not exist."}
+{"fn": "copy_files", "args": ["😀b😀", "a😀b😀c"], "error": "FileNotFoundError: Source path '😀b😀' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c", "./x/**/*.json"], "error": "FileNotFoundError: Source path 'a.b.c' does not exist."}
+{"fn": "copy_files", "args": ["é", ".leading"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["ns:key.path", "hello"], "error": "FileNotFoundError: Source path 'ns:key.path' does not exist."}
+{"fn": "copy_files", "args": ["﻿bom", "﻿bom"], "error": "FileNotFoundError: Source path '﻿bom' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "src/a/b.ts"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "日本語のテキストa😀b😀c"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["./x/**/*.json", "./x/**/*."], "error": "FileNotFoundError: Source path './x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["t", "straße"], "error": "FileNotFoundError: Source path 't' does not exist."}
+{"fn": "copy_files", "args": ["a..b", "b"], "error": "FileNotFoundError: Source path 'a..b' does not exist."}
+{"fn": "copy_files", "args": ["a", "a"], "error": "FileNotFoundError: Source path 'a' does not exist."}
+{"fn": "copy_files", "args": ["ab", "b"], "error": "FileNotFoundError: Source path 'ab' does not exist."}
+{"fn": "copy_files", "args": ["", "src/a/b.ts"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", "./x/**/*.json"], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["key_name-1", "trailing."], "error": "FileNotFoundError: Source path 'key_name-1' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "é"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["😀", "日本語のテキスト﻿bom"], "error": "FileNotFoundError: Source path '😀' does not exist."}
+{"fn": "copy_files", "args": ["emoji 👍🏽 mix", ".leading"], "error": "FileNotFoundError: Source path 'emoji 👍🏽 mix' does not exist."}
+{"fn": "copy_files", "args": ["  padded  ", "😀trailing."], "error": "FileNotFoundError: Source path '  padded  ' does not exist."}
+{"fn": "copy_files", "args": ["Hello World", "abc"], "error": "FileNotFoundError: Source path 'Hello World' does not exist."}
+{"fn": "copy_files", "args": ["İstanbul", "ab"], "error": "FileNotFoundError: Source path 'İstanbul' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c", "Hello World"], "error": "FileNotFoundError: Source path 'a.b.c' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "./x/**/*.json﻿bom"], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["a:b:c", "hello"], "error": "FileNotFoundError: Source path 'a:b:c' does not exist."}
+{"fn": "copy_files", "args": ["é", "a"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "\nLI"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": [".leading", "DING"], "error": "FileNotFoundError: Source path '.leading' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "hello"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキストabc", ""], "error": "FileNotFoundError: Source path '日本語のテキストabc' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "trailing.ns:key.path"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["", "ünïcödéab"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["a..b", "hello"], "error": "FileNotFoundError: Source path 'a..b' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "trailing."], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "ns:key.path"], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["é", "e"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["😀{name} has {count} items", "😀{NAME} HAS {COUNT} "], "error": "FileNotFoundError: Source path '😀{name} has {count} items' does not exist."}
+{"fn": "copy_files", "args": ["", "a😀b😀ca"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["😀", "HELLO"], "error": "FileNotFoundError: Source path '😀' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "hello world"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["é", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["trailing.", "ing."], "error": "FileNotFoundError: Source path 'trailing.' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "a..b  padded  "], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["SRC/A/B.TS./X/**/*", "src/a/b.ts./x/**/*.json"], "error": "FileNotFoundError: Source path 'SRC/A/B.TS./X/**/*' does not exist."}
+{"fn": "copy_files", "args": ["./x/**/*.json", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path './x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "ünïcödé"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["ab", "abcemoji 👍🏽 mix"], "error": "FileNotFoundError: Source path 'ab' does not exist."}
+{"fn": "copy_files", "args": ["ab", "{name} has {count} items"], "error": "FileNotFoundError: Source path 'ab' does not exist."}
+{"fn": "copy_files", "args": ["ahello", "abc"], "error": "FileNotFoundError: Source path 'ahello' does not exist."}
+{"fn": "copy_files", "args": ["a😀b😀c", "a😀b😀c"], "error": "FileNotFoundError: Source path 'a😀b😀c' does not exist."}
+{"fn": "copy_files", "args": ["  padded  ", "ab"], "error": "FileNotFoundError: Source path '  padded  ' does not exist."}
+{"fn": "copy_files", "args": ["é", "é"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["straße", "st"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": [":", "é"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "./x/**/*.json:"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": ["L", "HELLO"], "error": "FileNotFoundError: Source path 'L' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "é"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["HELLOa😀b😀c", "😀"], "error": "FileNotFoundError: Source path 'HELLOa😀b😀c' does not exist."}
+{"fn": "copy_files", "args": ["ns:key.path", "ns:key.p"], "error": "FileNotFoundError: Source path 'ns:key.path' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c", "﻿bom"], "error": "FileNotFoundError: Source path 'a.b.c' does not exist."}
+{"fn": "copy_files", "args": ["A", "a"], "error": "FileNotFoundError: Source path 'A' does not exist."}
+{"fn": "copy_files", "args": ["Hello World", "Hello World"], "error": "FileNotFoundError: Source path 'Hello World' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "emoji 👍🏽 mix"], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["a.b.c./x/**/*.json", ".leading"], "error": "FileNotFoundError: Source path 'a.b.c./x/**/*.json' does not exist."}
+{"fn": "copy_files", "args": ["Hello World", "straße"], "error": "FileNotFoundError: Source path 'Hello World' does not exist."}
+{"fn": "copy_files", "args": ["é", "a.b.c"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "hello"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["trailing.", "trai"], "error": "FileNotFoundError: Source path 'trailing.' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "."], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["rai", "trailing."], "error": "FileNotFoundError: Source path 'rai' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "İstanbul"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": [".leading", "src/a/b.ts"], "error": "FileNotFoundError: Source path '.leading' does not exist."}
+{"fn": "copy_files", "args": ["straße日本語のテキスト", "a..bemoji 👍🏽 mix"], "error": "FileNotFoundError: Source path 'straße日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "İstanbulns:key.path"], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["Hello World", "é"], "error": "FileNotFoundError: Source path 'Hello World' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", "İstanbul"], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["straße", "😀ab"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["﻿bom", "hello world"], "error": "FileNotFoundError: Source path '﻿bom' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "ns:key.path"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "É"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": [".leading", "a.b.c"], "error": "FileNotFoundError: Source path '.leading' does not exist."}
+{"fn": "copy_files", "args": ["😀", "a😀b😀c"], "error": "FileNotFoundError: Source path '😀' does not exist."}
+{"fn": "copy_files", "args": ["ns:key.pathstraße", "日本語のテキスト"], "error": "FileNotFoundError: Source path 'ns:key.pathstraße' does not exist."}
+{"fn": "copy_files", "args": ["\nLI", "line1\nline2"], "error": "FileNotFoundError: Source path '\nLI' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣ", "ab"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣ' does not exist."}
+{"fn": "copy_files", "args": ["a:b:c", "key_name-1"], "error": "FileNotFoundError: Source path 'a:b:c' does not exist."}
+{"fn": "copy_files", "args": ["a:b:c", "./x/**/*.json"], "error": "FileNotFoundError: Source path 'a:b:c' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "key_name-1"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["a", "ns:key.path"], "error": "FileNotFoundError: Source path 'a' does not exist."}
+{"fn": "copy_files", "args": [".", ".leadingstraße"], "ok": null}
+{"fn": "copy_files", "args": ["line1\nline2é", "é"], "error": "FileNotFoundError: Source path 'line1\nline2é' does not exist."}
+{"fn": "copy_files", "args": ["﻿boma:b:c", ""], "error": "FileNotFoundError: Source path '﻿boma:b:c' does not exist."}
+{"fn": "copy_files", "args": ["key_name-1", "日本語のテキスト"], "error": "FileNotFoundError: Source path 'key_name-1' does not exist."}
+{"fn": "copy_files", "args": ["\tSEPARAT", "tab\tseparated"], "error": "FileNotFoundError: Source path '\tSEPARAT' does not exist."}
+{"fn": "copy_files", "args": ["LL", "hello"], "error": "FileNotFoundError: Source path 'LL' does not exist."}
+{"fn": "copy_files", "args": ["a..b", "日本語のテキスト"], "error": "FileNotFoundError: Source path 'a..b' does not exist."}
+{"fn": "copy_files", "args": ["line1\n", "line1\nline2İstanbul"], "error": "FileNotFoundError: Source path 'line1\n' does not exist."}
+{"fn": "copy_files", "args": ["  padded  ", "key_name-1a.b.c"], "error": "FileNotFoundError: Source path '  padded  ' does not exist."}
+{"fn": "copy_files", "args": ["tab\tseparated", "HELLO"], "error": "FileNotFoundError: Source path 'tab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["hello worldemoji 👍🏽 mix", " worldemoji 👍🏽"], "error": "FileNotFoundError: Source path 'hello worldemoji 👍🏽 mix' does not exist."}
+{"fn": "copy_files", "args": ["{name} has {count} items", "a😀b😀c"], "error": "FileNotFoundError: Source path '{name} has {count} items' does not exist."}
+{"fn": "copy_files", "args": ["trailing.", "{name} has {count} items"], "error": "FileNotFoundError: Source path 'trailing.' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "line1\nline2"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣ", "ünïcödé"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣ' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", "2"], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["İstanbul", "hello world"], "error": "FileNotFoundError: Source path 'İstanbul' does not exist."}
+{"fn": "copy_files", "args": ["ünïcödé", "﻿boma:b:c"], "error": "FileNotFoundError: Source path 'ünïcödé' does not exist."}
+{"fn": "copy_files", "args": ["key_name-1", "ünïcödé"], "error": "FileNotFoundError: Source path 'key_name-1' does not exist."}
+{"fn": "copy_files", "args": ["line1\nline2", ""], "error": "FileNotFoundError: Source path 'line1\nline2' does not exist."}
+{"fn": "copy_files", "args": ["abc", "emoji 👍🏽 mix"], "error": "FileNotFoundError: Source path 'abc' does not exist."}
+{"fn": "copy_files", "args": ["hello world", "İstanbul"], "error": "FileNotFoundError: Source path 'hello world' does not exist."}
+{"fn": "copy_files", "args": ["{name} has {count} itemstrailing.", "{name} has {count} items"], "error": "FileNotFoundError: Source path '{name} has {count} itemstrailing.' does not exist."}
+{"fn": "copy_files", "args": [".leadingsrc/a/b.ts", ""], "error": "FileNotFoundError: Source path '.leadingsrc/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": [".leading", ":straße"], "error": "FileNotFoundError: Source path '.leading' does not exist."}
+{"fn": "copy_files", "args": ["straße", "HELLO"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["hello worldİstanbul", "a.b.chello world"], "error": "FileNotFoundError: Source path 'hello worldİstanbul' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキスト", "ünïcödéHELLO"], "error": "FileNotFoundError: Source path '日本語のテキスト' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "a.b.cé"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": [".leading", "in"], "error": "FileNotFoundError: Source path '.leading' does not exist."}
+{"fn": "copy_files", "args": [":", ":"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": ["😀", "a:b:c"], "error": "FileNotFoundError: Source path '😀' does not exist."}
+{"fn": "copy_files", "args": ["﻿bom", ""], "error": "FileNotFoundError: Source path '﻿bom' does not exist."}
+{"fn": "copy_files", "args": ["HELLO", "HELL"], "error": "FileNotFoundError: Source path 'HELLO' does not exist."}
+{"fn": "copy_files", "args": ["{name} has {count} items", "i"], "error": "FileNotFoundError: Source path '{name} has {count} items' does not exist."}
+{"fn": "copy_files", "args": ["a", "HELLOhello"], "error": "FileNotFoundError: Source path 'a' does not exist."}
+{"fn": "copy_files", "args": ["日本語のテキストtab\tseparated", "HELLO"], "error": "FileNotFoundError: Source path '日本語のテキストtab\tseparated' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣ", "./x/**/*.json"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣ' does not exist."}
+{"fn": "copy_files", "args": ["straße", "Hello World"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["Hello World", "./x/**/*.json"], "error": "FileNotFoundError: Source path 'Hello World' does not exist."}
+{"fn": "copy_files", "args": ["src/a/b.ts", "ns:key.path"], "error": "FileNotFoundError: Source path 'src/a/b.ts' does not exist."}
+{"fn": "copy_files", "args": ["Hello WorldHELLO", "hello world"], "error": "FileNotFoundError: Source path 'Hello WorldHELLO' does not exist."}
+{"fn": "copy_files", "args": ["a..b", "."], "error": "FileNotFoundError: Source path 'a..b' does not exist."}
+{"fn": "copy_files", "args": ["héllo wörld", "😀"], "error": "FileNotFoundError: Source path 'héllo wörld' does not exist."}
+{"fn": "copy_files", "args": ["👍🏽 thumbs", "😀"], "error": "FileNotFoundError: Source path '👍🏽 thumbs' does not exist."}
+{"fn": "copy_files", "args": ["日本語", "😀"], "error": "FileNotFoundError: Source path '日本語' does not exist."}
+{"fn": "copy_files", "args": ["", "😀"], "error": "FileNotFoundError: Source path '' does not exist."}
+{"fn": "copy_files", "args": ["é", "😀"], "error": "FileNotFoundError: Source path 'é' does not exist."}
+{"fn": "copy_files", "args": ["İstanbul", "😀"], "error": "FileNotFoundError: Source path 'İstanbul' does not exist."}
+{"fn": "copy_files", "args": ["straße", "😀"], "error": "FileNotFoundError: Source path 'straße' does not exist."}
+{"fn": "copy_files", "args": ["ılık ırmak", "😀"], "error": "FileNotFoundError: Source path 'ılık ırmak' does not exist."}
+{"fn": "copy_files", "args": ["👨‍👩‍👧 family", "😀"], "error": "FileNotFoundError: Source path '👨‍👩‍👧 family' does not exist."}
+{"fn": "copy_files", "args": ["a b", "😀"], "error": "FileNotFoundError: Source path 'a b' does not exist."}
+{"fn": "copy_files", "args": ["ΣΊΣΥΦΟΣ", "😀"], "error": "FileNotFoundError: Source path 'ΣΊΣΥΦΟΣ' does not exist."}
+{"fn": "copy_files", "args": ["a😀b", "😀"], "error": "FileNotFoundError: Source path 'a😀b' does not exist."}
+{"fn": "copy_files", "args": ["﻿bom", "😀"], "error": "FileNotFoundError: Source path '﻿bom' does not exist."}
+{"fn": "copy_files", "args": ["a²b x½ y①", "😀"], "error": "FileNotFoundError: Source path 'a²b x½ y①' does not exist."}
+{"fn": "copy_files", "args": ["aⅠb Ⅻ", "😀"], "error": "FileNotFoundError: Source path 'aⅠb Ⅻ' does not exist."}
+{"fn": "copy_files", "args": ["a𐐀b 𝐀bc", "😀"], "error": "FileNotFoundError: Source path 'a𐐀b 𝐀bc' does not exist."}
+{"fn": "copy_files", "args": ["कि ٣٤", "😀"], "error": "FileNotFoundError: Source path 'कि ٣٤' does not exist."}
+{"fn": "copy_files", "args": [":", "héllo wörld"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "👍🏽 thumbs"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "日本語"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", ""], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "İstanbul"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "straße"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "ılık ırmak"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "👨‍👩‍👧 family"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "a b"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "ΣΊΣΥΦΟΣ"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "a😀b"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "﻿bom"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "a²b x½ y①"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "aⅠb Ⅻ"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "a𐐀b 𝐀bc"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "copy_files", "args": [":", "कि ٣٤"], "error": "FileNotFoundError: Source path ':' does not exist."}
+{"fn": "get_language_code", "args": ["nb"], "ok": "nb"}
+{"fn": "get_language_code", "args": ["en-US"], "ok": "en-US"}
+{"fn": "copy_files", "args": ["/home/oguz/.gemini/antigravity/brain/8086df9a-e418-437f-a9ab-632fa8b364c7/scratch/lang_src", "/home/oguz/.gemini/antigravity/brain/8086df9a-e418-437f-a9ab-632fa8b364c7/scratch/lang_dst"], "ok": null}

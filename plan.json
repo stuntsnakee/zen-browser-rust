@@ -1,0 +1,3895 @@
+{
+  "schema": "rust-anything/analyze@1",
+  "language": "ts",
+  "summary": {
+    "packages": 2,
+    "source_files": 121,
+    "test_files": 779,
+    "ui_files": 0,
+    "loc": 62150,
+    "units": 44,
+    "ready": 17,
+    "caution": 26,
+    "blocked": 1,
+    "keep": 0,
+    "parse_errors": 2
+  },
+  "packages": [
+    {
+      "name": "zen-desktop",
+      "dir": "",
+      "order": 1,
+      "runtime": "node",
+      "workspace_deps": [],
+      "test_files": 779,
+      "units": [
+        "scripts/",
+        "src/browser/components/preferences/",
+        "src/zen/",
+        "src/zen/about/",
+        "src/zen/boosts/",
+        "src/zen/boosts/actors/",
+        "src/zen/common/",
+        "src/zen/common/actors/",
+        "src/zen/common/emojis/",
+        "src/zen/common/modules/",
+        "src/zen/common/sys/",
+        "src/zen/common/sys/ui/",
+        "src/zen/compact-mode/",
+        "src/zen/downloads/",
+        "src/zen/drag-and-drop/",
+        "src/zen/folders/",
+        "src/zen/glance/",
+        "src/zen/kbs/",
+        "src/zen/library/",
+        "src/zen/library/sections/",
+        "src/zen/little-window/",
+        "src/zen/live-folders/",
+        "src/zen/live-folders/providers/",
+        "src/zen/media/",
+        "src/zen/migration/",
+        "src/zen/mods/",
+        "src/zen/mods/actors/",
+        "src/zen/sessionstore/",
+        "src/zen/settings/",
+        "src/zen/settings/sections/",
+        "src/zen/share/",
+        "src/zen/space-routing/",
+        "src/zen/spaces/",
+        "src/zen/split-view/",
+        "src/zen/sync/",
+        "src/zen/tabs/",
+        "src/zen/tokens/",
+        "src/zen/urlbar/",
+        "src/zen/vendor/",
+        "src/zen/welcome/",
+        "src/zen/window-drag/actors/"
+      ]
+    },
+    {
+      "name": "tools/eslint-plugin-spidermonkey-js",
+      "dir": "tools/eslint-plugin-spidermonkey-js",
+      "order": 2,
+      "runtime": "node",
+      "workspace_deps": [],
+      "test_files": 0,
+      "units": [
+        "tools/eslint-plugin-spidermonkey-js/lib/",
+        "tools/eslint-plugin-spidermonkey-js/lib/environments/",
+        "tools/eslint-plugin-spidermonkey-js/lib/processors/"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "scripts/",
+      "package": "zen-desktop",
+      "files": [
+        "scripts/build_tokens.mjs",
+        "scripts/tokens_studio.mjs"
+      ],
+      "loc": 553,
+      "wave": 1,
+      "readiness": 65,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "node"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 4,
+          "samples": [
+            "scripts/build_tokens.mjs:60",
+            "scripts/tokens_studio.mjs:70",
+            "scripts/tokens_studio.mjs:101"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 13,
+          "samples": [
+            "scripts/build_tokens.mjs:30",
+            "scripts/tokens_studio.mjs:38",
+            "scripts/tokens_studio.mjs:39"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "scripts/tokens_studio.mjs:55"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 12,
+          "samples": [
+            "scripts/tokens_studio.mjs:215",
+            "scripts/tokens_studio.mjs:286",
+            "scripts/tokens_studio.mjs:291"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 6,
+          "samples": [
+            "scripts/tokens_studio.mjs:70",
+            "scripts/tokens_studio.mjs:85",
+            "scripts/tokens_studio.mjs:101"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "scripts/build_tokens.mjs:53",
+            "scripts/tokens_studio.mjs:360"
+          ]
+        }
+      ],
+      "internal_deps": [
+        "src/zen/tokens/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 3.3,
+      "priority": 57,
+      "exports": 4,
+      "bridgeable": 4,
+      "notes": [
+        "Imports `src/zen/tokens/`: port it first, or port them together."
+      ]
+    },
+    {
+      "id": "src/browser/components/preferences/",
+      "package": "zen-desktop",
+      "files": [
+        "src/browser/components/preferences/zen-settings.js"
+      ],
+      "loc": 580,
+      "wave": 0,
+      "readiness": 70,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/browser/components/preferences/zen-settings.js:323"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 30,
+          "samples": [
+            "src/browser/components/preferences/zen-settings.js:12",
+            "src/browser/components/preferences/zen-settings.js:45",
+            "src/browser/components/preferences/zen-settings.js:126"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/browser/components/preferences/zen-settings.js:242",
+            "src/browser/components/preferences/zen-settings.js:322"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/browser/components/preferences/zen-settings.js:231",
+            "src/browser/components/preferences/zen-settings.js:270"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/browser/components/preferences/zen-settings.js:240",
+            "src/browser/components/preferences/zen-settings.js:272"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.7,
+      "priority": 54,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/zen.globals.mjs"
+      ],
+      "loc": 290,
+      "wave": 0,
+      "readiness": 97,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 66,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/about/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/about/zen-about.js"
+      ],
+      "loc": 349,
+      "wave": 0,
+      "readiness": 82,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/about/zen-about.js:74"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/about/zen-about.js:30",
+            "src/zen/about/zen-about.js:278"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/about/zen-about.js:146"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/about/zen-about.js:254"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.9,
+      "priority": 60,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/boosts/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/boosts/ZenBoostReceiveDialog.mjs",
+        "src/zen/boosts/ZenBoostShareDialog.mjs",
+        "src/zen/boosts/ZenBoostsEditor.mjs",
+        "src/zen/boosts/ZenBoostsManager.sys.mjs",
+        "src/zen/boosts/ZenSelectorComponent.sys.mjs",
+        "src/zen/boosts/ZenZapBar.mjs",
+        "src/zen/boosts/ZenZapDissolve.sys.mjs",
+        "src/zen/boosts/ZenZapOverlayChild.sys.mjs",
+        "src/zen/boosts/zen-boost-editor.js",
+        "src/zen/boosts/zen-boost-receive.js",
+        "src/zen/boosts/zen-boost-share.js"
+      ],
+      "loc": 3844,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:387",
+            "src/zen/boosts/ZenSelectorComponent.sys.mjs:322"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:932"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 61,
+          "samples": [
+            "src/zen/boosts/ZenBoostShareDialog.mjs:131",
+            "src/zen/boosts/ZenBoostShareDialog.mjs:139",
+            "src/zen/boosts/ZenBoostShareDialog.mjs:161"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 12,
+          "samples": [
+            "src/zen/boosts/ZenBoostsEditor.mjs:169",
+            "src/zen/boosts/ZenBoostsEditor.mjs:699",
+            "src/zen/boosts/ZenBoostsEditor.mjs:1761"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/boosts/ZenBoostsEditor.mjs:435",
+            "src/zen/boosts/ZenBoostsEditor.mjs:468",
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:886"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/boosts/ZenZapBar.mjs:8"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:821"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 11,
+          "samples": [
+            "src/zen/boosts/ZenBoostShareDialog.mjs:315",
+            "src/zen/boosts/ZenBoostShareDialog.mjs:351",
+            "src/zen/boosts/ZenBoostsEditor.mjs:1681"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 10,
+          "samples": [
+            "src/zen/boosts/ZenBoostShareDialog.mjs:138",
+            "src/zen/boosts/ZenBoostShareDialog.mjs:170",
+            "src/zen/boosts/ZenBoostShareDialog.mjs:342"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/boosts/ZenBoostShareDialog.mjs:462",
+            "src/zen/boosts/ZenBoostsEditor.mjs:1336",
+            "src/zen/boosts/ZenBoostsEditor.mjs:1698"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:994",
+            "src/zen/boosts/ZenBoostsManager.sys.mjs:1031"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.7,
+      "priority": 14,
+      "exports": 6,
+      "bridgeable": 1,
+      "notes": [
+        "5 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/boosts/actors/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/boosts/actors/ZenBoostsChild.sys.mjs",
+        "src/zen/boosts/actors/ZenBoostsParent.sys.mjs"
+      ],
+      "loc": 486,
+      "wave": 0,
+      "readiness": 71,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 15,
+          "samples": [
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:127",
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:215",
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:227"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:65",
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:70",
+            "src/zen/boosts/actors/ZenBoostsParent.sys.mjs:23"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:13",
+            "src/zen/boosts/actors/ZenBoostsParent.sys.mjs:11"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:274",
+            "src/zen/boosts/actors/ZenBoostsChild.sys.mjs:416"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "devtools"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.8,
+      "priority": 55,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 npm dependency not in the crate table: check it by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/ZenPreloadedScripts.js",
+        "src/zen/common/zen-sets.js",
+        "src/zen/common/zenThemeModifier.js"
+      ],
+      "loc": 391,
+      "wave": 0,
+      "readiness": 89,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/zen-sets.js:33"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/zenThemeModifier.js:106"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/common/zen-sets.js:152"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.5,
+      "priority": 65,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/actors/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/actors/ZenContentHandlerChild.sys.mjs",
+        "src/zen/common/actors/ZenContentHandlerParent.sys.mjs"
+      ],
+      "loc": 212,
+      "wave": 0,
+      "readiness": 89,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/common/actors/ZenContentHandlerChild.sys.mjs:60",
+            "src/zen/common/actors/ZenContentHandlerChild.sys.mjs:63"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/common/actors/ZenContentHandlerChild.sys.mjs:56",
+            "src/zen/common/actors/ZenContentHandlerParent.sys.mjs:12"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/actors/ZenContentHandlerChild.sys.mjs:44"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/common/actors/ZenContentHandlerChild.sys.mjs:130"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 62,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/emojis/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/emojis/ZenEmojiPicker.mjs",
+        "src/zen/common/emojis/ZenEmojisData.min.mjs"
+      ],
+      "loc": 11498,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/common/emojis/ZenEmojiPicker.mjs:176",
+            "src/zen/common/emojis/ZenEmojiPicker.mjs:284"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/emojis/ZenEmojiPicker.mjs:33"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/emojis/ZenEmojiPicker.mjs:249"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 13,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/modules/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/modules/ZenCommonUtils.mjs",
+        "src/zen/common/modules/ZenHasPolyfill.mjs",
+        "src/zen/common/modules/ZenMenubar.mjs",
+        "src/zen/common/modules/ZenSessionStore.mjs",
+        "src/zen/common/modules/ZenSidebarNotification.mjs",
+        "src/zen/common/modules/ZenStartup.mjs",
+        "src/zen/common/modules/ZenToasts.mjs",
+        "src/zen/common/modules/ZenUIManager.mjs",
+        "src/zen/common/modules/ZenUpdates.mjs",
+        "src/zen/common/modules/ZenVerticalTabsManager.mjs"
+      ],
+      "loc": 2218,
+      "wave": 0,
+      "readiness": 26,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 34,
+          "samples": [
+            "src/zen/common/modules/ZenCommonUtils.mjs:47",
+            "src/zen/common/modules/ZenCommonUtils.mjs:51",
+            "src/zen/common/modules/ZenCommonUtils.mjs:54"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "src/zen/common/modules/ZenMenubar.mjs:56",
+            "src/zen/common/modules/ZenToasts.mjs:12",
+            "src/zen/common/modules/ZenUIManager.mjs:45"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/common/modules/ZenSessionStore.mjs:7",
+            "src/zen/common/modules/ZenSidebarNotification.mjs:21"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 8,
+          "samples": [
+            "src/zen/common/modules/ZenCommonUtils.mjs:56",
+            "src/zen/common/modules/ZenCommonUtils.mjs:69",
+            "src/zen/common/modules/ZenCommonUtils.mjs:110"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/common/modules/ZenUIManager.mjs:368"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.1,
+      "priority": 28,
+      "exports": 7,
+      "bridgeable": 5,
+      "notes": [
+        "10 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/sys/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/sys/ZenActorsManager.sys.mjs",
+        "src/zen/common/sys/ZenCustomizableUI.sys.mjs",
+        "src/zen/common/sys/ZenPGOTraining.sys.mjs",
+        "src/zen/common/sys/ZenUIMigration.sys.mjs"
+      ],
+      "loc": 1062,
+      "wave": 0,
+      "readiness": 54,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:470"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 75,
+          "samples": [
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:15",
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:109",
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:111"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/sys/ZenUIMigration.sys.mjs:224"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 13,
+          "samples": [
+            "src/zen/common/sys/ZenCustomizableUI.sys.mjs:107",
+            "src/zen/common/sys/ZenCustomizableUI.sys.mjs:141",
+            "src/zen/common/sys/ZenCustomizableUI.sys.mjs:149"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:110",
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:260",
+            "src/zen/common/sys/ZenPGOTraining.sys.mjs:278"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.5,
+      "priority": 42,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "3 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/common/sys/ui/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/common/sys/ui/ZenProgressBar.sys.mjs",
+        "src/zen/common/sys/ui/ZenUIComponent.sys.mjs"
+      ],
+      "loc": 169,
+      "wave": 0,
+      "readiness": 89,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/common/sys/ui/ZenProgressBar.sys.mjs:64",
+            "src/zen/common/sys/ui/ZenProgressBar.sys.mjs:65",
+            "src/zen/common/sys/ui/ZenProgressBar.sys.mjs:91"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/sys/ui/ZenUIComponent.sys.mjs:20"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/sys/ui/ZenProgressBar.sys.mjs:9"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/common/sys/ui/ZenProgressBar.sys.mjs:46"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.6,
+      "priority": 63,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/compact-mode/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/compact-mode/ZenCompactMode.mjs"
+      ],
+      "loc": 925,
+      "wave": 0,
+      "readiness": 73,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/compact-mode/ZenCompactMode.mjs:374",
+            "src/zen/compact-mode/ZenCompactMode.mjs:392",
+            "src/zen/compact-mode/ZenCompactMode.mjs:394"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/compact-mode/ZenCompactMode.mjs:278"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/compact-mode/ZenCompactMode.mjs:959"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.5,
+      "priority": 50,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/downloads/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/downloads/ZenDownloadAnimation.mjs"
+      ],
+      "loc": 451,
+      "wave": 0,
+      "readiness": 77,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "src/zen/downloads/ZenDownloadAnimation.mjs:20",
+            "src/zen/downloads/ZenDownloadAnimation.mjs:21",
+            "src/zen/downloads/ZenDownloadAnimation.mjs:24"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/downloads/ZenDownloadAnimation.mjs:19",
+            "src/zen/downloads/ZenDownloadAnimation.mjs:76"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/downloads/ZenDownloadAnimation.mjs:10"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 6,
+          "samples": [
+            "src/zen/downloads/ZenDownloadAnimation.mjs:25",
+            "src/zen/downloads/ZenDownloadAnimation.mjs:88",
+            "src/zen/downloads/ZenDownloadAnimation.mjs:256"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.2,
+      "priority": 57,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/drag-and-drop/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/drag-and-drop/ZenDragAndDrop.js"
+      ],
+      "loc": 1771,
+      "wave": 0,
+      "readiness": 36,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 6,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:197",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:249",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1835"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:901",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1163"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1394",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1469"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:63"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:899",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1227",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1228"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:60",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1340",
+            "src/zen/drag-and-drop/ZenDragAndDrop.js:1350"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.8,
+      "priority": 34,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/folders/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/folders/ZenFolder.mjs",
+        "src/zen/folders/ZenFolders.mjs"
+      ],
+      "loc": 2290,
+      "wave": 0,
+      "readiness": 9,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:942"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 52,
+          "samples": [
+            "src/zen/folders/ZenFolder.mjs:162",
+            "src/zen/folders/ZenFolder.mjs:174",
+            "src/zen/folders/ZenFolder.mjs:182"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 19,
+          "samples": [
+            "src/zen/folders/ZenFolder.mjs:231",
+            "src/zen/folders/ZenFolders.mjs:47",
+            "src/zen/folders/ZenFolders.mjs:333"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/folders/ZenFolder.mjs:11",
+            "src/zen/folders/ZenFolders.mjs:38"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:315"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:1042"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 6,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:820",
+            "src/zen/folders/ZenFolders.mjs:1267",
+            "src/zen/folders/ZenFolders.mjs:1270"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:318",
+            "src/zen/folders/ZenFolders.mjs:1040",
+            "src/zen/folders/ZenFolders.mjs:1336"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/folders/ZenFolders.mjs:8",
+            "src/zen/folders/ZenFolders.mjs:820"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.5,
+      "priority": 22,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/glance/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/glance/ZenGlanceManager.mjs"
+      ],
+      "loc": 1389,
+      "wave": 0,
+      "readiness": 49,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 24,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:98",
+            "src/zen/glance/ZenGlanceManager.mjs:133",
+            "src/zen/glance/ZenGlanceManager.mjs:149"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:22",
+            "src/zen/glance/ZenGlanceManager.mjs:1965"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:16"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:37"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:862",
+            "src/zen/glance/ZenGlanceManager.mjs:1341",
+            "src/zen/glance/ZenGlanceManager.mjs:1342"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/glance/ZenGlanceManager.mjs:186",
+            "src/zen/glance/ZenGlanceManager.mjs:526",
+            "src/zen/glance/ZenGlanceManager.mjs:1717"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.4,
+      "priority": 38,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/kbs/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs"
+      ],
+      "loc": 483,
+      "wave": 0,
+      "readiness": 73,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 18,
+          "samples": [
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:240",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:246",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:313"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:48",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:49",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:164"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:245",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:316",
+            "src/zen/kbs/ZenKeyboardShortcuts.sys.mjs:367"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.5,
+      "priority": 59,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/library/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/library/ZenLibrary.mjs",
+        "src/zen/library/ZenLibraryDragAndDrop.mjs",
+        "src/zen/library/ZenLibraryMediaPreview.mjs",
+        "src/zen/library/ZenLibraryUtils.sys.mjs",
+        "src/zen/library/ZenLibraryWidget.sys.mjs"
+      ],
+      "loc": 2590,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 6,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:642",
+            "src/zen/library/ZenLibraryUtils.sys.mjs:119",
+            "src/zen/library/ZenLibraryUtils.sys.mjs:120"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/library/ZenLibraryMediaPreview.mjs:15"
+          ]
+        },
+        {
+          "risk": "date-parsing",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/library/ZenLibraryWidget.sys.mjs:608"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 15,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:58",
+            "src/zen/library/ZenLibrary.mjs:127",
+            "src/zen/library/ZenLibrary.mjs:139"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:465",
+            "src/zen/library/ZenLibrary.mjs:547",
+            "src/zen/library/ZenLibrary.mjs:562"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:117",
+            "src/zen/library/ZenLibrary.mjs:526"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:50",
+            "src/zen/library/ZenLibraryDragAndDrop.mjs:5"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/library/ZenLibrary.mjs:992",
+            "src/zen/library/ZenLibraryMediaPreview.mjs:462",
+            "src/zen/library/ZenLibraryMediaPreview.mjs:486"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/library/ZenLibraryMediaPreview.mjs:345",
+            "src/zen/library/ZenLibraryMediaPreview.mjs:450",
+            "src/zen/library/ZenLibraryMediaPreview.mjs:452"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/library/ZenLibraryMediaPreview.mjs:450"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.0,
+      "priority": 15,
+      "exports": 17,
+      "bridgeable": 13,
+      "notes": [
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/library/sections/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/library/sections/ZenLibraryBoostsSection.mjs",
+        "src/zen/library/sections/ZenLibraryDownloadsSection.mjs",
+        "src/zen/library/sections/ZenLibraryHistorySection.mjs",
+        "src/zen/library/sections/ZenLibraryMediaSection.mjs",
+        "src/zen/library/sections/ZenLibrarySearchSection.mjs",
+        "src/zen/library/sections/ZenLibrarySpaceRoutingSection.mjs",
+        "src/zen/library/sections/ZenLibrarySpacesSection.mjs"
+      ],
+      "loc": 3714,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 7,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryBoostsSection.mjs:90",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:27",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:33"
+          ]
+        },
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 6,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:157",
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:171",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:634"
+          ]
+        },
+        {
+          "risk": "date-parsing",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:346",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:104",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:390"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/library/sections/ZenLibrarySpaceRoutingSection.mjs:296"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 32,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryBoostsSection.mjs:108",
+            "src/zen/library/sections/ZenLibraryBoostsSection.mjs:118",
+            "src/zen/library/sections/ZenLibraryBoostsSection.mjs:135"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:413",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:434",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:448"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryBoostsSection.mjs:18",
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:53",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:115"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 9,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:256",
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:329",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:101"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:233",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:252",
+            "src/zen/library/sections/ZenLibraryMediaSection.mjs:219"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/library/sections/ZenLibraryDownloadsSection.mjs:663",
+            "src/zen/library/sections/ZenLibraryHistorySection.mjs:627",
+            "src/zen/library/sections/ZenLibrarySpacesSection.mjs:337"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.3,
+      "priority": 15,
+      "exports": 8,
+      "bridgeable": 1,
+      "notes": [
+        "16 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/little-window/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/little-window/ZenLittleWindow.sys.mjs",
+        "src/zen/little-window/ZenLittleWindowChrome.mjs"
+      ],
+      "loc": 926,
+      "wave": 0,
+      "readiness": 52,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:708",
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:710"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:22"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 23,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:191",
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:208",
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:215"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:129"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:40"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 11,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:32",
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:61",
+            "src/zen/little-window/ZenLittleWindow.sys.mjs:143"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:185",
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:467",
+            "src/zen/little-window/ZenLittleWindowChrome.mjs:493"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.6,
+      "priority": 40,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/live-folders/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/live-folders/ZenLiveFolder.sys.mjs",
+        "src/zen/live-folders/ZenLiveFoldersManager.sys.mjs",
+        "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs"
+      ],
+      "loc": 1050,
+      "wave": 0,
+      "readiness": 33,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:201",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:294",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:299"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:13"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 24,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:29",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:31",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:53"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 8,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:158",
+            "src/zen/live-folders/ZenLiveFoldersManager.sys.mjs:42",
+            "src/zen/live-folders/ZenLiveFoldersManager.sys.mjs:43"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:243",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:245",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:290"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:173",
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:177"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:29"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 10,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:22",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:26",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:74"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:99",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:153",
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:249"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:43",
+            "src/zen/live-folders/ZenLiveFolder.sys.mjs:76",
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:236"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/ZenLiveFoldersUI.sys.mjs:111"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.5,
+      "priority": 32,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/live-folders/providers/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs",
+        "src/zen/live-folders/providers/RssLiveFolder.sys.mjs"
+      ],
+      "loc": 625,
+      "wave": 0,
+      "readiness": 45,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:48"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:321"
+          ]
+        },
+        {
+          "risk": "date-parsing",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:64"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 21,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:33",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:52",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:74"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:29",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:30",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:87"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:76",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:199",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:228"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:16",
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:18"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:152"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 10,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:34",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:65",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:136"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:66",
+            "src/zen/live-folders/providers/GithubLiveFolder.sys.mjs:137"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:299"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/live-folders/providers/RssLiveFolder.sys.mjs:42"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.8,
+      "priority": 38,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/media/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/media/ZenMediaController.sys.mjs"
+      ],
+      "loc": 665,
+      "wave": 0,
+      "readiness": 69,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/media/ZenMediaController.sys.mjs:301",
+            "src/zen/media/ZenMediaController.sys.mjs:304"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/media/ZenMediaController.sys.mjs:57",
+            "src/zen/media/ZenMediaController.sys.mjs:425",
+            "src/zen/media/ZenMediaController.sys.mjs:477"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/media/ZenMediaController.sys.mjs:183",
+            "src/zen/media/ZenMediaController.sys.mjs:461"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/media/ZenMediaController.sys.mjs:476"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/media/ZenMediaController.sys.mjs:678"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.3,
+      "priority": 52,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "3 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/migration/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/migration/ZenMigrationUtils.sys.mjs",
+        "src/zen/migration/ZenProfileMigrators.sys.mjs"
+      ],
+      "loc": 733,
+      "wave": 0,
+      "readiness": 48,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "date-parsing",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "src/zen/migration/ZenProfileMigrators.sys.mjs:116",
+            "src/zen/migration/ZenProfileMigrators.sys.mjs:119"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 37,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:446",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:455",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:470"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:37",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:194",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:200"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:190",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:215"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/migration/ZenProfileMigrators.sys.mjs:31",
+            "src/zen/migration/ZenProfileMigrators.sys.mjs:96",
+            "src/zen/migration/ZenProfileMigrators.sys.mjs:194"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:97"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:96",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:132",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:452"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:156",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:222",
+            "src/zen/migration/ZenMigrationUtils.sys.mjs:252"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.7,
+      "priority": 42,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "4 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/mods/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/mods/ZenMods.mjs"
+      ],
+      "loc": 553,
+      "wave": 0,
+      "readiness": 59,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:31"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 77,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:56",
+            "src/zen/mods/ZenMods.mjs:57",
+            "src/zen/mods/ZenMods.mjs:64"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:111",
+            "src/zen/mods/ZenMods.mjs:537",
+            "src/zen/mods/ZenMods.mjs:664"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:287",
+            "src/zen/mods/ZenMods.mjs:332",
+            "src/zen/mods/ZenMods.mjs:355"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:19"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 15,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:73",
+            "src/zen/mods/ZenMods.mjs:148",
+            "src/zen/mods/ZenMods.mjs:331"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/mods/ZenMods.mjs:34"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.0,
+      "priority": 51,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/mods/actors/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs",
+        "src/zen/mods/actors/ZenModsMarketplaceParent.sys.mjs"
+      ],
+      "loc": 173,
+      "wave": 0,
+      "readiness": 87,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 20,
+          "samples": [
+            "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs:53",
+            "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs:54",
+            "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs:59"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/mods/actors/ZenModsMarketplaceChild.sys.mjs:5",
+            "src/zen/mods/actors/ZenModsMarketplaceParent.sys.mjs:5"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 61,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/sessionstore/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/sessionstore/ZenSessionManager.sys.mjs",
+        "src/zen/sessionstore/ZenWindowSync.sys.mjs"
+      ],
+      "loc": 2054,
+      "wave": 0,
+      "readiness": 13,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:689",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:695",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:344"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 60,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:118",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:119",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:138"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:815",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:927",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:114"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:149",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:156"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:149",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:1611"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 24,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:78",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:144",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:163"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 11,
+          "samples": [
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:81",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:82",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:83"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:675",
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:755",
+            "src/zen/sessionstore/ZenWindowSync.sys.mjs:344"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/sessionstore/ZenSessionManager.sys.mjs:183"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.7,
+      "priority": 22,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "3 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/settings/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/settings/ZenSettings.sys.mjs",
+        "src/zen/settings/ZenSettingsWindow.mjs"
+      ],
+      "loc": 426,
+      "wave": 1,
+      "readiness": 76,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/settings/ZenSettingsWindow.mjs:231"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "src/zen/settings/ZenSettingsWindow.mjs:108",
+            "src/zen/settings/ZenSettingsWindow.mjs:109",
+            "src/zen/settings/ZenSettingsWindow.mjs:177"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/settings/ZenSettingsWindow.mjs:85",
+            "src/zen/settings/ZenSettingsWindow.mjs:97"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/settings/ZenSettingsWindow.mjs:322",
+            "src/zen/settings/ZenSettingsWindow.mjs:324"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/settings/ZenSettingsWindow.mjs:63"
+          ]
+        }
+      ],
+      "internal_deps": [
+        "src/zen/settings/sections/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.5,
+      "priority": 64,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Imports `src/zen/settings/sections/`: port it first, or port them together."
+      ]
+    },
+    {
+      "id": "src/zen/settings/sections/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/settings/sections/ZenSettingsAdvanced.mjs",
+        "src/zen/settings/sections/ZenSettingsAppearance.mjs",
+        "src/zen/settings/sections/ZenSettingsContainers.mjs",
+        "src/zen/settings/sections/ZenSettingsFilter.mjs",
+        "src/zen/settings/sections/ZenSettingsGeneral.mjs",
+        "src/zen/settings/sections/ZenSettingsLanguage.mjs",
+        "src/zen/settings/sections/ZenSettingsLinks.mjs",
+        "src/zen/settings/sections/ZenSettingsSearch.mjs",
+        "src/zen/settings/sections/ZenSettingsShortcuts.mjs"
+      ],
+      "loc": 1715,
+      "wave": 0,
+      "readiness": 27,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 4,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsAppearance.mjs:70",
+            "src/zen/settings/sections/ZenSettingsContainers.mjs:68",
+            "src/zen/settings/sections/ZenSettingsContainers.mjs:105"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 52,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsContainers.mjs:205",
+            "src/zen/settings/sections/ZenSettingsContainers.mjs:210",
+            "src/zen/settings/sections/ZenSettingsContainers.mjs:219"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsFilter.mjs:11",
+            "src/zen/settings/sections/ZenSettingsFilter.mjs:69",
+            "src/zen/settings/sections/ZenSettingsFilter.mjs:114"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsLinks.mjs:72"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 9,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsGeneral.mjs:75",
+            "src/zen/settings/sections/ZenSettingsGeneral.mjs:88",
+            "src/zen/settings/sections/ZenSettingsGeneral.mjs:99"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsAppearance.mjs:29",
+            "src/zen/settings/sections/ZenSettingsShortcuts.mjs:449"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/settings/sections/ZenSettingsGeneral.mjs:290"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 1.7,
+      "priority": 29,
+      "exports": 9,
+      "bridgeable": 2,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/share/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/share/ZenShareClient.sys.mjs",
+        "src/zen/share/ZenShareManager.mjs",
+        "src/zen/share/zen-share-confirm.js"
+      ],
+      "loc": 1077,
+      "wave": 0,
+      "readiness": 17,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 7,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:173",
+            "src/zen/share/ZenShareClient.sys.mjs:246",
+            "src/zen/share/ZenShareClient.sys.mjs:272"
+          ]
+        },
+        {
+          "risk": "date-parsing",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:203",
+            "src/zen/share/ZenShareClient.sys.mjs:266",
+            "src/zen/share/ZenShareManager.mjs:133"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/share/ZenShareManager.mjs:22"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/share/ZenShareManager.mjs:133"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 53,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:95",
+            "src/zen/share/ZenShareClient.sys.mjs:96",
+            "src/zen/share/ZenShareClient.sys.mjs:100"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:236",
+            "src/zen/share/ZenShareClient.sys.mjs:237",
+            "src/zen/share/ZenShareClient.sys.mjs:264"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:168",
+            "src/zen/share/ZenShareClient.sys.mjs:243",
+            "src/zen/share/ZenShareManager.mjs:266"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:50",
+            "src/zen/share/ZenShareManager.mjs:30"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 21,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:104",
+            "src/zen/share/ZenShareClient.sys.mjs:115",
+            "src/zen/share/ZenShareClient.sys.mjs:122"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:203",
+            "src/zen/share/ZenShareClient.sys.mjs:217",
+            "src/zen/share/ZenShareClient.sys.mjs:263"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/share/ZenShareClient.sys.mjs:167",
+            "src/zen/share/ZenShareClient.sys.mjs:232"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/share/ZenShareManager.mjs:328"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.5,
+      "priority": 24,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "4 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/space-routing/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs",
+        "src/zen/space-routing/ZenSpaceRoutingNavigation.sys.mjs"
+      ],
+      "loc": 628,
+      "wave": 0,
+      "readiness": 61,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:690"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:685"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:655"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 13,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:201",
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:207",
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:430"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingNavigation.sys.mjs:16"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 9,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:147",
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:300",
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:378"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingNavigation.sys.mjs:31",
+            "src/zen/space-routing/ZenSpaceRoutingNavigation.sys.mjs:32",
+            "src/zen/space-routing/ZenSpaceRoutingNavigation.sys.mjs:33"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/space-routing/ZenSpaceRoutingManager.sys.mjs:712"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.8,
+      "priority": 45,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/spaces/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/spaces/ZenGradientGenerator.mjs",
+        "src/zen/spaces/ZenSpace.mjs",
+        "src/zen/spaces/ZenSpaceAddSwipe.mjs",
+        "src/zen/spaces/ZenSpaceBookmarksStorage.js",
+        "src/zen/spaces/ZenSpaceCreation.mjs",
+        "src/zen/spaces/ZenSpaceIcons.mjs",
+        "src/zen/spaces/ZenSpaceManager.mjs",
+        "src/zen/spaces/ZenSpacesSwipe.mjs"
+      ],
+      "loc": 7385,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 18,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:109",
+            "src/zen/spaces/ZenGradientGenerator.mjs:110",
+            "src/zen/spaces/ZenGradientGenerator.mjs:416"
+          ]
+        },
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/spaces/ZenSpaceManager.mjs:24"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 157,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:211",
+            "src/zen/spaces/ZenGradientGenerator.mjs:403",
+            "src/zen/spaces/ZenGradientGenerator.mjs:901"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 13,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:191",
+            "src/zen/spaces/ZenGradientGenerator.mjs:192",
+            "src/zen/spaces/ZenGradientGenerator.mjs:336"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:169",
+            "src/zen/spaces/ZenSpace.mjs:12",
+            "src/zen/spaces/ZenSpace.mjs:52"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:25",
+            "src/zen/spaces/ZenGradientGenerator.mjs:26",
+            "src/zen/spaces/ZenSpace.mjs:289"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/spaces/ZenSpaceManager.mjs:705"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 44,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:143",
+            "src/zen/spaces/ZenGradientGenerator.mjs:149",
+            "src/zen/spaces/ZenGradientGenerator.mjs:313"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 15,
+          "samples": [
+            "src/zen/spaces/ZenSpace.mjs:288",
+            "src/zen/spaces/ZenSpaceBookmarksStorage.js:16",
+            "src/zen/spaces/ZenSpaceBookmarksStorage.js:165"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:824",
+            "src/zen/spaces/ZenGradientGenerator.mjs:2452",
+            "src/zen/spaces/ZenGradientGenerator.mjs:2552"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/spaces/ZenGradientGenerator.mjs:562",
+            "src/zen/spaces/ZenSpaceBookmarksStorage.js:136",
+            "src/zen/spaces/ZenSpaceManager.mjs:712"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.6,
+      "priority": 16,
+      "exports": 4,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "5 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/split-view/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/split-view/ZenViewSplitter.mjs"
+      ],
+      "loc": 2147,
+      "wave": 0,
+      "readiness": 19,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 13,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:231",
+            "src/zen/split-view/ZenViewSplitter.mjs:645",
+            "src/zen/split-view/ZenViewSplitter.mjs:657"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:79",
+            "src/zen/split-view/ZenViewSplitter.mjs:673",
+            "src/zen/split-view/ZenViewSplitter.mjs:1096"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:175",
+            "src/zen/split-view/ZenViewSplitter.mjs:509",
+            "src/zen/split-view/ZenViewSplitter.mjs:618"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:39",
+            "src/zen/split-view/ZenViewSplitter.mjs:73"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:1998",
+            "src/zen/split-view/ZenViewSplitter.mjs:2076",
+            "src/zen/split-view/ZenViewSplitter.mjs:2303"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/split-view/ZenViewSplitter.mjs:1917"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.7,
+      "priority": 25,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 import uses aliases or virtual modules and was not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/sync/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/sync/ZenSpacesSync.sys.mjs",
+        "src/zen/sync/ZenSpacesSyncApplier.sys.mjs",
+        "src/zen/sync/ZenSpacesSyncModel.sys.mjs"
+      ],
+      "loc": 1654,
+      "wave": 0,
+      "readiness": 14,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:244",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:254"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 30,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:81",
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:137",
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:237"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 29,
+          "samples": [
+            "src/zen/sync/ZenSpacesSync.sys.mjs:43",
+            "src/zen/sync/ZenSpacesSync.sys.mjs:47",
+            "src/zen/sync/ZenSpacesSync.sys.mjs:51"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/zen/sync/ZenSpacesSync.sys.mjs:31",
+            "src/zen/sync/ZenSpacesSync.sys.mjs:42",
+            "src/zen/sync/ZenSpacesSync.sys.mjs:82"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:228",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:279",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:336"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:47",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:60"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:90",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:133"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 20,
+          "samples": [
+            "src/zen/sync/ZenSpacesSync.sys.mjs:112",
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:62",
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:166"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:679",
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:121"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncApplier.sys.mjs:888"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/sync/ZenSpacesSyncModel.sys.mjs:837"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 3.0,
+      "priority": 26,
+      "exports": 6,
+      "bridgeable": 4,
+      "notes": [
+        "8 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/tabs/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/tabs/ZenEssentialsPromo.mjs",
+        "src/zen/tabs/ZenPinnedTabManager.mjs",
+        "src/zen/tabs/ZenTabRenamer.mjs"
+      ],
+      "loc": 1243,
+      "wave": 0,
+      "readiness": 53,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 18,
+          "samples": [
+            "src/zen/tabs/ZenPinnedTabManager.mjs:171",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:174",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:246"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/tabs/ZenEssentialsPromo.mjs:13",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:66",
+            "src/zen/tabs/ZenTabRenamer.mjs:10"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/tabs/ZenPinnedTabManager.mjs:329"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "src/zen/tabs/ZenPinnedTabManager.mjs:87",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:273",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:297"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/tabs/ZenPinnedTabManager.mjs:1147",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:1149",
+            "src/zen/tabs/ZenPinnedTabManager.mjs:1171"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/tabs/ZenPinnedTabManager.mjs:168"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.1,
+      "priority": 41,
+      "exports": 1,
+      "bridgeable": 1,
+      "notes": [
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/tokens/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/tokens/tokens.mjs"
+      ],
+      "loc": 94,
+      "wave": 0,
+      "readiness": 88,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "node"
+      ],
+      "risks": [
+        {
+          "risk": "intl",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "src/zen/tokens/tokens.mjs:23"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "src/zen/tokens/tokens.mjs:36",
+            "src/zen/tokens/tokens.mjs:40",
+            "src/zen/tokens/tokens.mjs:44"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "src/zen/tokens/tokens.mjs:46",
+            "src/zen/tokens/tokens.mjs:51",
+            "src/zen/tokens/tokens.mjs:58"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/tokens/tokens.mjs:39"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 5.3,
+      "priority": 72,
+      "exports": 3,
+      "bridgeable": 3,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/urlbar/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/urlbar/ZenSiteDataPanel.sys.mjs",
+        "src/zen/urlbar/ZenUBActionsProvider.sys.mjs",
+        "src/zen/urlbar/ZenUBGlobalActions.sys.mjs",
+        "src/zen/urlbar/ZenUBProvider.sys.mjs",
+        "src/zen/urlbar/ZenUBResultsLearner.sys.mjs",
+        "src/zen/urlbar/ZenUBSidebarProvider.sys.mjs",
+        "src/zen/urlbar/ZenUrlbarController.mjs"
+      ],
+      "loc": 2286,
+      "wave": 0,
+      "readiness": 11,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:117",
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:281",
+            "src/zen/urlbar/ZenUrlbarController.mjs:397"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 15,
+          "samples": [
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:910",
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:917",
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:918"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 11,
+          "samples": [
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:199",
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:499",
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:80"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:140",
+            "src/zen/urlbar/ZenUBSidebarProvider.sys.mjs:25"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/urlbar/ZenUrlbarController.mjs:305"
+          ]
+        },
+        {
+          "risk": "web-apis",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:103"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:131",
+            "src/zen/urlbar/ZenSiteDataPanel.sys.mjs:519",
+            "src/zen/urlbar/ZenUBActionsProvider.sys.mjs:102"
+          ]
+        },
+        {
+          "risk": "json",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/urlbar/ZenUBResultsLearner.sys.mjs:17",
+            "src/zen/urlbar/ZenUBResultsLearner.sys.mjs:58"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/urlbar/ZenUBSidebarProvider.sys.mjs:158"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.0,
+      "priority": 20,
+      "exports": 7,
+      "bridgeable": 5,
+      "notes": [
+        "12 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/vendor/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/vendor/motion.min.mjs"
+      ],
+      "loc": 1,
+      "wave": 0,
+      "readiness": 37,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [
+        "node",
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 21,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 99,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 23,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 15,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 11,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 50,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 8,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 2,
+          "samples": [
+            "src/zen/vendor/motion.min.mjs:5"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 14300.0,
+      "priority": 51,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/welcome/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/welcome/ZenWelcome.mjs"
+      ],
+      "loc": 952,
+      "wave": 0,
+      "readiness": 62,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "browser"
+      ],
+      "risks": [
+        {
+          "risk": "async",
+          "severity": "medium",
+          "count": 56,
+          "samples": [
+            "src/zen/welcome/ZenWelcome.mjs:43",
+            "src/zen/welcome/ZenWelcome.mjs:48",
+            "src/zen/welcome/ZenWelcome.mjs:113"
+          ]
+        },
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "src/zen/welcome/ZenWelcome.mjs:37",
+            "src/zen/welcome/ZenWelcome.mjs:178",
+            "src/zen/welcome/ZenWelcome.mjs:878"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "src/zen/welcome/ZenWelcome.mjs:47",
+            "src/zen/welcome/ZenWelcome.mjs:183",
+            "src/zen/welcome/ZenWelcome.mjs:202"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.9,
+      "priority": 47,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/zen/window-drag/actors/",
+      "package": "zen-desktop",
+      "files": [
+        "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs",
+        "src/zen/window-drag/actors/ZenWindowDragParent.sys.mjs"
+      ],
+      "loc": 286,
+      "wave": 0,
+      "readiness": 88,
+      "status": "caution",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "ordered-collections",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:25",
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:27"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:55",
+            "src/zen/window-drag/actors/ZenWindowDragParent.sys.mjs:16"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:95",
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:96",
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:162"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/zen/window-drag/actors/ZenWindowDragChild.sys.mjs:131"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.0,
+      "priority": 64,
+      "exports": 2,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "2 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "tools/eslint-plugin-spidermonkey-js/lib/",
+      "package": "tools/eslint-plugin-spidermonkey-js",
+      "files": [
+        "tools/eslint-plugin-spidermonkey-js/lib/index.js"
+      ],
+      "loc": 10,
+      "wave": 1,
+      "readiness": 100,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [
+        "tools/eslint-plugin-spidermonkey-js/lib/environments/",
+        "tools/eslint-plugin-spidermonkey-js/lib/processors/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 51,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Imports `tools/eslint-plugin-spidermonkey-js/lib/environments/`, `tools/eslint-plugin-spidermonkey-js/lib/processors/`: port them first, or port them together.",
+        "No tests found: write characterization tests against the original code first."
+      ]
+    },
+    {
+      "id": "tools/eslint-plugin-spidermonkey-js/lib/environments/",
+      "package": "tools/eslint-plugin-spidermonkey-js",
+      "files": [
+        "tools/eslint-plugin-spidermonkey-js/lib/environments/self-hosted.js"
+      ],
+      "loc": 123,
+      "wave": 0,
+      "readiness": 87,
+      "status": "blocked",
+      "bridge": "napi-rs",
+      "platforms": [
+        "node"
+      ],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "tools/eslint-plugin-spidermonkey-js/lib/environments/self-hosted.js:154"
+          ]
+        },
+        {
+          "risk": "dynamic-code",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "tools/eslint-plugin-spidermonkey-js/lib/environments/self-hosted.js:32"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 6.5,
+      "priority": 67,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Uses dynamic code (eval, new Function or computed imports).",
+        "Leaf: imports no other unit.",
+        "No tests found: write characterization tests against the original code first."
+      ]
+    },
+    {
+      "id": "tools/eslint-plugin-spidermonkey-js/lib/processors/",
+      "package": "tools/eslint-plugin-spidermonkey-js",
+      "files": [
+        "tools/eslint-plugin-spidermonkey-js/lib/processors/self-hosted.js"
+      ],
+      "loc": 79,
+      "wave": 0,
+      "readiness": 97,
+      "status": "ready",
+      "bridge": "napi-rs",
+      "platforms": [
+        "node"
+      ],
+      "risks": [],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 1,
+      "density": 5.1,
+      "priority": 68,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit.",
+        "No tests found: write characterization tests against the original code first."
+      ]
+    }
+  ],
+  "start_here": [
+    "src/zen/tokens/",
+    "scripts/",
+    "src/zen/tabs/"
+  ],
+  "dependencies": [
+    {
+      "name": "devtools",
+      "used_by": 1,
+      "crates": null,
+      "fit": "unknown",
+      "note": ""
+    }
+  ]
+}

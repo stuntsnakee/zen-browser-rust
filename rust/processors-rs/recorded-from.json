@@ -1,0 +1,19 @@
+{
+  "unit": "tools/eslint-plugin-spidermonkey-js/lib/processors/",
+  "files": 1,
+  "fingerprint": "ba918ed4b9170542",
+  "cases": 183,
+  "cases_hash": "079cfacbe7c0070a",
+  "coverage": {
+    "lines": 107,
+    "reached": 103,
+    "files": [
+      {
+        "file": "tools/eslint-plugin-spidermonkey-js/lib/processors/self-hosted.js",
+        "lines": 107,
+        "reached": 103,
+        "missed": "33, 53-55"
+      }
+    ]
+  }
+}

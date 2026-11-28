@@ -1,0 +1,17 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "build_tokens",
+  "commands": [],
+  "units": [
+    {
+      "name": "scripts",
+      "crate": "scripts-rs",
+      "path": "../scripts-rs",
+      "commands": [
+        "build_tokens"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_SCRIPTS"
+    }
+  ],
+  "lifted": true
+}

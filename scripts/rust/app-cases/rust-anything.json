@@ -1,0 +1,15 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "update_service_dumps",
+  "run": [
+    "python3",
+    "update_service_dumps.py"
+  ],
+  "timeout_secs": 30,
+  "recorded": [
+    "empty-dumps",
+    "missing-original",
+    "merge-ok",
+    "missing-dumps-dir"
+  ]
+}

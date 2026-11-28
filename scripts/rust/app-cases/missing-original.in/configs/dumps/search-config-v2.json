@@ -1,0 +1,6 @@
+// comment
+{
+  "remove": {
+    "identifiers": ["perplexity", "wikipedia-*"]
+  }
+}

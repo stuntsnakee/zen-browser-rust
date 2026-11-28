@@ -1,0 +1,62 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/home/oguz/Belgeler/zen-browser-rust/scripts",
+  "unit": "copy_language_pack.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "copy-language-pack-rs",
+  "exports": [
+    {
+      "name": "get_language_code",
+      "file": "copy_language_pack.py",
+      "line": 13,
+      "params": [
+        {
+          "name": "lang_id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "copy_files",
+      "file": "copy_language_pack.py",
+      "line": 65,
+      "params": [
+        {
+          "name": "source",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "destination",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "copy_browser_locales",
+      "file": "copy_language_pack.py",
+      "line": 31,
+      "reason": "a command-line entry point: it stays in Python, and `app front-door` takes the command line over when the whole app moves"
+    }
+  ],
+  "end_state": "bindings"
+}

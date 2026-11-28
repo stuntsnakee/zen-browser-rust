@@ -87,6 +87,28 @@ def copy_files(source: str, destination: str):
       shutil.copy2(src_file, dest_file)  # Copy file with metadata
 
 
+# >>> rust-anything: copy-language-pack-rs is on. `rust-anything disable ./rust/copy-language-pack-rs` removes this block.
+def _rust_anything_copy_language_pack_rs():
+    import importlib, os, sys
+    mode = os.environ.get("RUST_ANYTHING_MODE")
+    if mode == "old" or os.environ.get("RUST_ANYTHING_UNIT_COPY_LANGUAGE_PACK") == "original":
+        return
+    at = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "./rust/copy-language-pack-rs/python"))
+    sys.path.insert(0, at)
+    try:
+        native = importlib.import_module("copy_language_pack_rs")
+    except ImportError:
+        if mode == "new":
+            raise
+        return
+    finally:
+        sys.path.remove(at)
+    globals().update({name: getattr(native, name) for name in ["get_language_code", "copy_files"]})
+
+
+_rust_anything_copy_language_pack_rs()
+del _rust_anything_copy_language_pack_rs
+# <<< rust-anything: copy-language-pack-rs
 if __name__ == "__main__":
   if len(sys.argv) != 2:
     print("Usage: python script.py <LANG>")

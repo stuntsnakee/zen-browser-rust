@@ -1,0 +1,20 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "build_tokens",
+  "run": [
+    "node",
+    "scripts/build_tokens.mjs"
+  ],
+  "timeout_secs": 30,
+  "fresh": [
+    "src/zen/tokens",
+    "src/zen/common/styles/zen-tokens.css"
+  ],
+  "recorded": [
+    "check-ok",
+    "write-default",
+    "from-studio-missing",
+    "from-studio-empty",
+    "trap-001-from-studio"
+  ]
+}

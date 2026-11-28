@@ -1,0 +1,20 @@
+profile = { release.lto = true, release.codegen-units = 1 }
+dev-dependencies = { trycmd = "1" }
+[package]
+name = "build_tokens"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+description = "`build_tokens` in Rust, lifted by rust-anything from its front door"
+
+[[bin]]
+name = "build_tokens"
+path = "src/main.rs"
+
+[dependencies]
+clap = "4"
+scripts-rs = { path = "../scripts-rs" }
+serde_json = "1"
+
+[workspace]

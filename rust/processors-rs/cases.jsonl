@@ -1,0 +1,183 @@
+{"fn":"preprocess","args":[null,true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[null,[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,"x"],"ok":[true]}
+{"fn":"preprocess","args":[0,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[true,["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[],"x"],"ok":[[]]}
+{"fn":"preprocess","args":[0,true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[],{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],"x"],"ok":[["a",1]]}
+{"fn":"preprocess","args":[{"a":"b"},"x"],"ok":[{"a":"b"}]}
+{"fn":"preprocess","args":[0,{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[0,"x"],"ok":[0]}
+{"fn":"preprocess","args":[0,0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[{"a":"b"},[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x","x"],"ok":["x"]}
+{"fn":"preprocess","args":["x",{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[0,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[],{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[0,[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{},"x"],"ok":[{}]}
+{"fn":"preprocess","args":[[],true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[true,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[[],{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[],0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[["a",1],true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[0,["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x",null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[{},{}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[0,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,"x"],"ok":[null]}
+{"fn":"preprocess","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},"x"],"ok":[{"a":{"b":"c"}}]}
+{"fn":"preprocess","args":[[],[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[[],null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"preprocess","args":[{},true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[],["a",1]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":"b"},0],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[true,[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"a":{"b":"c"}},[]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["x","X"],"ok":["x"]}
+{"fn":"preprocess","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[[3,1,2],true],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":[null,[3,1,2]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[{"a":"b"},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[0,0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x",["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,"x"],"error":"Spread syntax requires ...iterable[Symbol.iterator] to be a function"}
+{"fn":"postprocess","args":[true,["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x","x"],"ok":["x"]}
+{"fn":"postprocess","args":[["a",1],true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[null,["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x",{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],"x"],"ok":["a",1]}
+{"fn":"postprocess","args":[[],null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":["x",null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[{},["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,"x"],"error":"messages is not iterable (cannot read property null)"}
+{"fn":"postprocess","args":[[],true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[{},"x"],"error":"Spread syntax requires ...iterable[Symbol.iterator] to be a function"}
+{"fn":"postprocess","args":[{},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,"x"],"error":"Spread syntax requires ...iterable[Symbol.iterator] to be a function"}
+{"fn":"postprocess","args":["x",true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},"x"],"error":"Spread syntax requires ...iterable[Symbol.iterator] to be a function"}
+{"fn":"postprocess","args":["x",[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x",{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[0,{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x",{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[["a",1],[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},true],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x",0],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":"b"},{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},"x"],"error":"Spread syntax requires ...iterable[Symbol.iterator] to be a function"}
+{"fn":"postprocess","args":[null,[]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[true,{}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[[],"x"],"ok":[]}
+{"fn":"postprocess","args":[{"a":{"b":"c"}},{"a":"b"}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[0,["a",1]],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[{},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":["X","x"],"ok":["X"]}
+{"fn":"postprocess","args":[0,{"a":{"b":"c"}}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":["x","X"],"ok":["x"]}
+{"fn":"postprocess","args":[{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7},null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[[3,1,2],null],"error":"Cannot read properties of null (reading 'split')"}
+{"fn":"postprocess","args":[null,{"2":4,"10":3,"zebra":1,"apple":2,"é":5,"Apple":6}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,{"n":9007199254740992,"f":1e+21,"t":0.1,"neg":-7}],"error":"filename.split is not a function"}
+{"fn":"postprocess","args":[null,[3,1,2]],"error":"filename.split is not a function"}
+{"fn":"preprocess","args":["function foo() {\n#ifdef DEBUG\n  let x = 1;\n#define FOO(a) \\\n  (a + 1)\n#endif\n  return 0;\n}\n","js/src/builtin/Array.js"],"ok":["function foo() {\n// prettier-ignore -- #ifdef DEBUG\n  let x = 1;\n// prettier-ignore -- #define FOO(a) \\\n// prettier-ignore --   (a + 1)\n// prettier-ignore -- #endif\n  return 0;\n}\n"]}
+{"fn":"preprocess","args":["const x = 1;\n#if 1\nconst y = 2;\n","src/other/file.js"],"ok":["const x = 1;\n#if 1\nconst y = 2;\n"]}
+{"fn":"preprocess","args":["#if DEBUG\nlet a = 1;","C:\\repo\\js\\src\\builtin\\Map.js"],"ok":["#if DEBUG\nlet a = 1;"]}
+{"fn":"postprocess","args":[[{"line":1,"column":3,"message":"err","fix":{"range":[2,5],"text":"bar"}}],"src/other/file.js"],"ok":[{"line":1,"column":3,"message":"err","fix":{"range":[2,5],"text":"bar"}}]}
+{"fn":"postprocess","args":[[{"line":1,"column":1,"message":"ok","fix":{"range":[10,13],"text":"baz"}},{"line":0,"column":1,"message":"bad_line","fix":{"range":[0,1],"text":"x"}},{"line":5,"column":1,"message":"oob_line","fix":{"range":[0,1],"text":"x"}},{"line":1,"column":2,"message":"no_fix"}],"/abs/js/src/builtin/Array.js"],"ok":[{"line":1,"column":1,"message":"ok","fix":{"text":"baz","range":[0,3]}},{"line":0,"column":1,"message":"bad_line"},{"line":5,"column":1,"message":"oob_line"},{"line":1,"column":2,"message":"no_fix"}]}
+{"fn":"postprocess","args":[[{"line":1,"column":1,"message":"nested","fix":{"range":[1,4],"text":"abc"}}],"js/src/builtin/Array.js"],"ok":[{"line":1,"column":1,"message":"nested","fix":{"text":"abc","range":[0,3]}}]}

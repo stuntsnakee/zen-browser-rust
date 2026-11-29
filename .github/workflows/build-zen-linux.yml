@@ -1,4 +1,4 @@
-name: Build Zen Browser (Linux Free Runner)
+name: Build Zen Browser (Linux Free Runner - Max Optimized PGO+LTO+v3)
 
 on:
   workflow_dispatch:
@@ -18,23 +18,15 @@ permissions:
   contents: read
 
 jobs:
-  build-zen-linux:
-    name: Build Zen Linux (x86_64)
+  rust-tools:
+    name: Test & Build Rust Tools
     runs-on: ubuntu-latest
     env:
       CARGO_TERM_COLOR: always
       CARGO_INCREMENTAL: 0
-
     steps:
-      - name: Free Disk Space (Ubuntu)
-        uses: jlumbroso/free-disk-space@main
-        with:
-          tool-cache: false
-
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          submodules: recursive
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -75,46 +67,90 @@ jobs:
           done
           npm run tokens -- --check
 
+  pgo-profile:
+    name: PGO Stage 1 - Generate Profile Data
+    needs: rust-tools
+    if: ${{ !inputs.tools-only }}
+    runs-on: ubuntu-latest
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_INCREMENTAL: 0
+    steps:
+      - name: Free Disk Space (Ubuntu)
+        uses: jlumbroso/free-disk-space@main
+        with:
+          tool-cache: false
+
+      - name: Configure swap and check runner CPU/RAM
+        run: |
+          free -h
+          df -h
+          lscpu | grep -E "Model name|Flags" || true
+          if [ "$(swapon --show | wc -l)" -lt 2 ]; then
+            sudo fallocate -l 8G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile
+          fi
+          free -h
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: npm
+
+      - name: Setup Rust toolchain
+        run: |
+          TOOLCHAIN=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rust-toolchain.toml)
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain "$TOOLCHAIN"
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.cargo/bin/rustup" target add x86_64-unknown-linux-gnu
+
+      - name: Restore Rust tool targets cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            rust/app/target
+            scripts/rust/*/target
+            tools/virustotal-checker/rust/target
+          key: ${{ runner.os }}-rust-tools-${{ hashFiles('rust/**/Cargo.*', 'scripts/rust/**/Cargo.*', 'tools/virustotal-checker/rust/Cargo.*') }}
+
       - name: Install system dependencies
-        if: ${{ !inputs.tools-only }}
         run: |
           sudo apt-get update
           sudo apt-get install -y \
             python3 python3-pip dos2unix yasm nasm build-essential rsync \
             libgtk2.0-dev libpython3-dev m4 uuid libasound2-dev \
             libcurl4-openssl-dev libdbus-1-dev libdrm-dev libdbus-glib-1-dev \
-            libgtk-3-dev libpulse-dev libx11-xcb-dev libxt-dev xvfb lld llvm clang
+            libgtk-3-dev libpulse-dev libx11-xcb-dev libxt-dev xvfb lld llvm clang \
+            libnvidia-egl-wayland1 mesa-utils libgl1-mesa-dri
 
       - name: Install npm dependencies
-        if: ${{ !inputs.tools-only }}
         run: npm ci
 
       - name: Setup Git
-        if: ${{ !inputs.tools-only }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
 
       - name: Load Surfer CI setup
-        if: ${{ !inputs.tools-only }}
         run: npm run surfer -- ci --brand release --display-version "${{ inputs.display-version }}"
 
       - name: Download Firefox source
-        if: ${{ !inputs.tools-only }}
         run: npm run download
 
       - name: Import Zen patches and service dumps
-        if: ${{ !inputs.tools-only }}
         env:
           SURFER_COMPAT: x86_64
         run: npm run import
 
       - name: Build language packs
-        if: ${{ !inputs.tools-only }}
         run: sh scripts/download-language-packs.sh
 
       - name: Bootstrap Firefox toolchain
-        if: ${{ !inputs.tools-only }}
         env:
           SURFER_PLATFORM: linux
         run: |
@@ -124,14 +160,180 @@ jobs:
           fi
           ./mach --no-interactive bootstrap --application-choice browser
 
-      - name: Build Zen Browser (Linux x86_64, non-PGO/non-LTO for free runner)
-        if: ${{ !inputs.tools-only }}
+      - name: Build Stage 1 (PGO instrumented, no LTO for fast profiling)
         env:
           SURFER_PLATFORM: linux
           SURFER_COMPAT: x86_64
           ZEN_RELEASE: "1"
-          ZEN_GA_DISABLE_PGO: "1"
-          ZEN_DISABLE_LTO: "1"
+          ZEN_GA_GENERATE_PROFILE: "1"
+          ZEN_STAGE1_NO_LTO: "1"
+        run: |
+          ulimit -n 4096
+          if grep -qw avx2 /proc/cpuinfo && grep -qw fma /proc/cpuinfo && grep -qw bmi2 /proc/cpuinfo; then
+            echo "Runner supports x86-64-v3, enabling ZEN_MAX_OPT=1 for Stage 1"
+            export ZEN_MAX_OPT=1
+          fi
+          Xvfb :2 -nolisten tcp -noreset -screen 0 1024x768x24 &
+          export DISPLAY=:2
+          if [ -d "$HOME/.mozbuild/clang/bin" ]; then
+            export CC="$HOME/.mozbuild/clang/bin/clang"
+            export CXX="$HOME/.mozbuild/clang/bin/clang++"
+          else
+            export CC=clang
+            export CXX=clang++
+          fi
+          npm run build
+
+      - name: Generate PGO profile data (Extended Corpus + Zen UI tour)
+        env:
+          SURFER_PLATFORM: linux
+          SURFER_COMPAT: x86_64
+          ZEN_RELEASE: "1"
+          ZEN_GA_GENERATE_PROFILE: "1"
+          ZEN_STAGE1_NO_LTO: "1"
+        run: |
+          set -x
+          if grep -qw avx2 /proc/cpuinfo && grep -qw fma /proc/cpuinfo && grep -qw bmi2 /proc/cpuinfo; then
+            export ZEN_MAX_OPT=1
+          fi
+          Xvfb :2 -nolisten tcp -noreset -screen 0 1024x768x24 &
+          sleep 2
+          export DISPLAY=:2
+          export LLVM_PROFDATA="$HOME/.mozbuild/clang/bin/llvm-profdata"
+          export JARLOG_FILE=en-US.log
+          export LIBGL_ALWAYS_SOFTWARE=1
+          export MOZ_WEBRENDER=1
+          mkdir -p "$GITHUB_WORKSPACE/pgo-artifact"
+          cd engine
+          cargo build --release --manifest-path ../scripts/rust/download-pgo-extended-corpus-cli/Cargo.toml
+          ../scripts/rust/download-pgo-extended-corpus-cli/target/release/download_pgo_extended_corpus
+          ./mach package
+          ./mach python build/pgo/profileserver.py --extended-corpus ./pgo-extended-corpus
+          mv merged.profdata "$GITHUB_WORKSPACE/pgo-artifact/merged.profdata"
+          mv en-US.log "$GITHUB_WORKSPACE/pgo-artifact/en-US.log"
+          ls -lh "$GITHUB_WORKSPACE/pgo-artifact/"
+
+      - name: Upload PGO profile data artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zen-pgo-profile
+          path: pgo-artifact/*
+          if-no-files-found: error
+          retention-days: 3
+
+  build-zen-linux:
+    name: PGO Stage 2 - Build Optimized Zen Linux (x86_64-v3 + PGO + Full LTO)
+    needs: [rust-tools, pgo-profile]
+    if: ${{ !inputs.tools-only }}
+    runs-on: ubuntu-latest
+    env:
+      CARGO_TERM_COLOR: always
+      CARGO_INCREMENTAL: 0
+    steps:
+      - name: Free Disk Space (Ubuntu)
+        uses: jlumbroso/free-disk-space@main
+        with:
+          tool-cache: false
+
+      - name: Configure 12GB swap for Full LTO linking
+        run: |
+          free -h
+          sudo swapoff -a || true
+          sudo rm -f /swapfile /mnt/swapfile || true
+          sudo fallocate -l 12G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
+          df -h
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: ".nvmrc"
+          cache: npm
+
+      - name: Setup Rust toolchain
+        run: |
+          TOOLCHAIN=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rust-toolchain.toml)
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain "$TOOLCHAIN"
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+          "$HOME/.cargo/bin/rustup" target add x86_64-unknown-linux-gnu
+
+      - name: Restore Rust tool targets cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            rust/app/target
+            scripts/rust/*/target
+            tools/virustotal-checker/rust/target
+          key: ${{ runner.os }}-rust-tools-${{ hashFiles('rust/**/Cargo.*', 'scripts/rust/**/Cargo.*', 'tools/virustotal-checker/rust/Cargo.*') }}
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            python3 python3-pip dos2unix yasm nasm build-essential rsync \
+            libgtk2.0-dev libpython3-dev m4 uuid libasound2-dev \
+            libcurl4-openssl-dev libdbus-1-dev libdrm-dev libdbus-glib-1-dev \
+            libgtk-3-dev libpulse-dev libx11-xcb-dev libxt-dev xvfb lld llvm clang
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Setup Git
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Load Surfer CI setup
+        run: npm run surfer -- ci --brand release --display-version "${{ inputs.display-version }}"
+
+      - name: Download Firefox source
+        run: npm run download
+
+      - name: Import Zen patches and service dumps
+        env:
+          SURFER_COMPAT: x86_64
+        run: npm run import
+
+      - name: Build language packs
+        run: sh scripts/download-language-packs.sh
+
+      - name: Download PGO profile data
+        uses: actions/download-artifact@v4
+        with:
+          name: zen-pgo-profile
+          path: pgo-artifact
+
+      - name: Stage PGO profile data into ~/artifact
+        run: |
+          mkdir -p "$HOME/artifact"
+          cp -a pgo-artifact/* "$HOME/artifact/"
+          rm -rf pgo-artifact
+          ls -lh "$HOME/artifact/"
+
+      - name: Bootstrap Firefox toolchain
+        env:
+          SURFER_PLATFORM: linux
+        run: |
+          cd engine
+          if ! git rev-parse --verify HEAD >/dev/null 2>&1; then
+            git commit --allow-empty -m "zen base" --no-verify
+          fi
+          ./mach --no-interactive bootstrap --application-choice browser
+
+      - name: Build Zen Browser (Linux x86_64-v3 + PGO + Full LTO)
+        env:
+          SURFER_PLATFORM: linux
+          SURFER_COMPAT: x86_64
+          ZEN_RELEASE: "1"
+          ZEN_MAX_OPT: "1"
         run: |
           ulimit -n 4096
           Xvfb :2 -nolisten tcp -noreset -screen 0 1024x768x24 &
@@ -146,17 +348,14 @@ jobs:
           npm run build
 
       - name: Package Zen Browser
-        if: ${{ !inputs.tools-only }}
         env:
           SURFER_PLATFORM: linux
           SURFER_COMPAT: x86_64
           ZEN_RELEASE: "1"
-          ZEN_GA_DISABLE_PGO: "1"
-          ZEN_DISABLE_LTO: "1"
+          ZEN_MAX_OPT: "1"
         run: npm run package
 
       - name: Upload Zen Browser Linux artifact
-        if: ${{ !inputs.tools-only }}
         uses: actions/upload-artifact@v4
         with:
           name: zen-browser-linux-x86_64

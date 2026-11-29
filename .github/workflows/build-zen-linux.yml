@@ -80,7 +80,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y \
-            python3 python3-pip dos2unix yasm nasm build-essential \
+            python3 python3-pip dos2unix yasm nasm build-essential rsync \
             libgtk2.0-dev libpython3-dev m4 uuid libasound2-dev \
             libcurl4-openssl-dev libdbus-1-dev libdrm-dev libdbus-glib-1-dev \
             libgtk-3-dev libpulse-dev libx11-xcb-dev libxt-dev xvfb lld llvm clang
@@ -108,6 +108,10 @@ jobs:
         env:
           SURFER_COMPAT: x86_64
         run: npm run import
+
+      - name: Build language packs
+        if: ${{ !inputs.tools-only }}
+        run: sh scripts/download-language-packs.sh
 
       - name: Bootstrap Firefox toolchain
         if: ${{ !inputs.tools-only }}
